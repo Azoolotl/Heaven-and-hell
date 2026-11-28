@@ -80,17 +80,21 @@ jobs:
         run: python .github/scripts/patch_sovereign_arenas.py project/heaven-hell-fabric
       - name: Add natural Sovereign events and summoning relics
         run: python .github/scripts/patch_sovereign_events.py project/heaven-hell-fabric
+      - name: Add final-phase Sovereign objectives and animated signatures
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_finale.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_finale.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_finale.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
-          zip -qr ../heaven-hell-fabric-v1.0.2-dev-events-src.zip heaven-hell-fabric
+          zip -qr ../heaven-hell-fabric-v1.0.3-dev-finale-src.zip heaven-hell-fabric
       - name: Build mod
         working-directory: project/heaven-hell-fabric
         run: gradle --no-daemon clean build
       - name: Upload mod and patched source
         uses: actions/upload-artifact@v4
         with:
-          name: heaven-hell-fabric-v1.0.2-dev-events
+          name: heaven-hell-fabric-v1.0.3-dev-finale
           path: |
             project/heaven-hell-fabric/build/libs/*.jar
             heaven-hell-fabric-v1.0.2-dev-events-src.zip
