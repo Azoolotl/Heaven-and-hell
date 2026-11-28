@@ -45,7 +45,7 @@ replacement = '''        if (runtime.age % 100 == 0) {
         level.sendParticles(haze, boss.getX(), boss.getY() + 1.0, boss.getZ(),
                 runtime.seraphiel ? 8 : 14, 7.0, 2.0, 7.0, 0.015);
         if (runtime.phase == 3) {
-            level.sendParticles(runtime.seraphiel ? ParticleTypes.FLASH : ParticleTypes.LAVA,
+            level.sendParticles(runtime.seraphiel ? ParticleTypes.FLASH : ParticleTypes.FLAME,
                     boss.getX(), boss.getY() + 2.0, boss.getZ(), 2, 2.0, 1.0, 2.0, 0.0);
         }
     }
