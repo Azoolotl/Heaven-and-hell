@@ -110,8 +110,8 @@ jobs:
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/SovereignWeaponService.java.gz.b64'); out=pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignWeaponService.java'); out.write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python -c "from pathlib import Path; p=Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/items/SovereignWeaponItem.java'); s=p.read_text(); old='SovereignWeaponService.activate(player, this);'; assert old in s; p.write_text(s.replace(old, 'SovereignWeaponService.activate((net.minecraft.server.level.ServerPlayer) player, this);', 1))"
-      - name: Inspect generated Sovereign weapon service
-        run: python .github/scripts/inspect_weapon_service.py project/heaven-hell-fabric
+      - name: Fix standing dash, aim steering, Elytra pose and terrain-breaking impacts
+        run: python .github/scripts/patch_sovereign_weapon_controls.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
