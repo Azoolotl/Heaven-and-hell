@@ -22,7 +22,6 @@ replace(
         owner.setOnGround(false);
         owner.fallDistance = 0.0F;
         owner.setDeltaMovement(direction.scale(3.2).add(0, 0.28, 0));
-        owner.hasImpulse = true;
         owner.hurtMarked = true;''',
 "standing dash launch")
 
@@ -32,7 +31,6 @@ replace(
 '''            owner.setOnGround(false);
             owner.fallDistance = 0.0F;
             owner.setDeltaMovement(dash.direction.scale(3.2).add(0, 0.22, 0));
-            owner.hasImpulse = true;
             owner.hurtMarked = true;''',
 "standing dash sustain")
 
@@ -46,7 +44,6 @@ replace(
         owner.setOnGround(false);
         owner.startFallFlying();
         owner.setDeltaMovement(direction.scale(1.7).add(0, 0.35, 0));
-        owner.hasImpulse = true;
         owner.hurtMarked = true;''',
 "angel flight launch and Elytra pose")
 
@@ -58,7 +55,6 @@ replace(
             owner.setOnGround(false);
             owner.startFallFlying();
             owner.setDeltaMovement(flight.direction.scale(1.75).add(0.0, 0.12, 0.0));
-            owner.hasImpulse = true;
             owner.hurtMarked = true;''',
 "live aim-controlled angel flight")
 
