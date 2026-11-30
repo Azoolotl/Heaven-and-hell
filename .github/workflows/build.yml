@@ -1,4 +1,4 @@
-name: Build Heaven & Hell — Sovereigns validation (safe surfaces and model integration)
+name: Build Heaven & Hell — Sovereigns validation (GeckoLib 5.4.6 package fix)
 # Rebuild after unconditional GeckoLib dependency wiring and newline fix
 
 on:
