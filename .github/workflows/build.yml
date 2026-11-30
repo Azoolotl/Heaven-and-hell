@@ -112,18 +112,22 @@ jobs:
           python -c "from pathlib import Path; p=Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/items/SovereignWeaponItem.java'); s=p.read_text(); old='SovereignWeaponService.activate(player, this);'; assert old in s; p.write_text(s.replace(old, 'SovereignWeaponService.activate((net.minecraft.server.level.ServerPlayer) player, this);', 1))"
       - name: Fix standing dash, aim steering, Elytra pose and terrain-breaking impacts
         run: python .github/scripts/patch_sovereign_weapon_controls.py project/heaven-hell-fabric
+      - name: Apply Sovereign polish — admin-only events, 3D weapons, boss cinematics and relic awakening
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_polish.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_polish.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_polish.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
-          zip -qr ../heaven-hell-fabric-v1.0.4-dev-balance-src.zip heaven-hell-fabric
+          zip -qr ../heaven-hell-fabric-v1.0.5-dev-polish-src.zip heaven-hell-fabric
       - name: Build mod
         working-directory: project/heaven-hell-fabric
         run: gradle --no-daemon clean build
       - name: Upload mod and patched source
         uses: actions/upload-artifact@v4
         with:
-          name: heaven-hell-fabric-v1.0.4-dev-balance
+          name: heaven-hell-fabric-v1.0.5-dev-polish
           path: |
             project/heaven-hell-fabric/build/libs/*.jar
-            heaven-hell-fabric-v1.0.2-dev-events-src.zip
+            heaven-hell-fabric-v1.0.5-dev-polish-src.zip
           if-no-files-found: error
