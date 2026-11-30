@@ -155,9 +155,8 @@ edit("HeavenHell.java",
 # Race-specific PvP karma: killing a Demon rewards karma; killing an Angel costs karma;
 # killing a Human costs karma to Humans and Demons, but not to Angels.
 edit("api/KarmaService.java",
-     "        PlayerData data = HeavenHell.DATA.get(actor.method_5667());\n        int amount = Math.max(-100, Math.min(100, requestedAmount));",
-     """        PlayerData data = HeavenHell.DATA.get(actor.method_5667());
-        int amount = Math.max(-100, Math.min(100, requestedAmount));
+     "        int amount = Math.max(-100, Math.min(100, requestedAmount));",
+     """        int amount = Math.max(-100, Math.min(100, requestedAmount));
         if (event == KarmaEvent.PLAYER_KILL && target != null) {
             Race killerRace = data.race;
             Race victimRace = HeavenHell.DATA.get(target.method_5667()).race;
