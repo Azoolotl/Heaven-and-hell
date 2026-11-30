@@ -18,32 +18,33 @@ fallbacks = {
 }
 for event, existing_sound in fallbacks.items():
     sounds[event] = {"sounds": [{"name": f"heavenhell:{existing_sound}"}]}
-sounds_path.write_text(json.dumps(sounds, indent=2) + "\\n", encoding="utf-8")
+sounds_path.write_text(json.dumps(sounds, indent=2) + chr(10), encoding="utf-8")
 
 audio_path = root / "src/main/java/com/kuku/heavenhell/audio/AbilitySounds.java"
 audio = audio_path.read_text(encoding="utf-8")
 if "SERAPHIEL_SUMMON" not in audio:
-    pattern = r'public static final (\\w+) INFERNAL_CATACLYSM = register\\("infernal_cataclysm"\\);'
+    pattern = r'public static final ([A-Za-z0-9_]+) INFERNAL_CATACLYSM = register\("infernal_cataclysm"\);'
     match = re.search(pattern, audio)
     if not match:
         raise SystemExit("AbilitySounds registration anchor not found")
     event_type = match.group(1)
-    additions = (
-        f'\\n    public static final {event_type} SERAPHIEL_SUMMON = register("seraphiel_summon");'
-        f'\\n    public static final {event_type} SERAPHIEL_ULTIMATE = register("seraphiel_ultimate");'
-        f'\\n    public static final {event_type} MALACHAR_SUMMON = register("malachar_summon");'
-        f'\\n    public static final {event_type} MALACHAR_AMBIENT = register("malachar_ambient");'
-        f'\\n    public static final {event_type} MALACHAR_ULTIMATE = register("malachar_ultimate");'
-    )
-    audio = audio[:match.end()] + additions + audio[match.end():]
+    additions = chr(10).join([
+        f'    public static final {event_type} SERAPHIEL_SUMMON = register("seraphiel_summon");',
+        f'    public static final {event_type} SERAPHIEL_ULTIMATE = register("seraphiel_ultimate");',
+        f'    public static final {event_type} MALACHAR_SUMMON = register("malachar_summon");',
+        f'    public static final {event_type} MALACHAR_AMBIENT = register("malachar_ambient");',
+        f'    public static final {event_type} MALACHAR_ULTIMATE = register("malachar_ultimate");',
+    ])
+    audio = audio[:match.end()] + chr(10) + additions + audio[match.end():]
 audio_path.write_text(audio, encoding="utf-8")
 
 boss_path = root / "src/main/java/com/kuku/heavenhell/gameplay/SovereignBossService.java"
 source = boss_path.read_text(encoding="utf-8")
 if "import com.kuku.heavenhell.audio.AbilitySounds;" not in source:
+    package_marker = "package com.kuku.heavenhell.gameplay;" + chr(10)
     source = source.replace(
-        "package com.kuku.heavenhell.gameplay;\\n",
-        "package com.kuku.heavenhell.gameplay;\\n\\nimport com.kuku.heavenhell.audio.AbilitySounds;\\n",
+        package_marker,
+        package_marker + chr(10) + "import com.kuku.heavenhell.audio.AbilitySounds;" + chr(10),
         1
     )
 
