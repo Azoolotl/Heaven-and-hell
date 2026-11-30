@@ -112,7 +112,11 @@ jobs:
           python -c "from pathlib import Path; p=Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/items/SovereignWeaponItem.java'); s=p.read_text(); old='SovereignWeaponService.activate(player, this);'; assert old in s; p.write_text(s.replace(old, 'SovereignWeaponService.activate((net.minecraft.server.level.ServerPlayer) player, this);', 1))"
       - name: Fix standing dash, aim steering, Elytra pose and terrain-breaking impacts
         run: python .github/scripts/patch_sovereign_weapon_controls.py project/heaven-hell-fabric
-      - name: Apply Sovereign polish — admin-only events, 3D weapons, boss cinematics and relic awakening
+      - name: Install supplied Seraphic Blade and Abyssal Greatsword models
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_weapon_models.py.gz.b64'); pathlib.Path('.github/scripts/patch_weapon_models.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_weapon_models.py project/heaven-hell-fabric
+      - name: Add Sovereign cinematics, relic resonance, and admin-only encounters
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_polish.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_polish.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python .github/scripts/patch_sovereign_polish.py project/heaven-hell-fabric
