@@ -103,6 +103,9 @@ jobs:
         run: python .github/scripts/patch_sovereign_models.py project/heaven-hell-fabric
       - name: Register GeckoLib in centralized Gradle repositories
         run: python .github/scripts/patch_geckolib_settings_repo.py project/heaven-hell-fabric
+      - name: Verify GeckoLib appears on compile classpath
+        working-directory: project/heaven-hell-fabric
+        run: gradle --no-daemon dependencies --configuration compileClasspath
       - name: Replace Sovereign weapons with the two-ability combat overhaul
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/SovereignWeaponService.java.gz.b64'); out=pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignWeaponService.java'); out.write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
