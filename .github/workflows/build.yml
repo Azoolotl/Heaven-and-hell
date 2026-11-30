@@ -21,7 +21,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: '25'
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -32,6 +32,8 @@ jobs:
           unzip -q heaven-hell-fabric-v0.3.0-dev.zip -d project
       - name: Upgrade Fabric Loom to GeckoLib-compatible version
         run: python .github/scripts/patch_loom_geckolib_compat.py project/heaven-hell-fabric
+      - name: Keep Minecraft mod bytecode at Java 21
+        run: python .github/scripts/patch_compile_java_release.py project/heaven-hell-fabric
       - name: Patch Minecraft 1.21.11 API compatibility and existing updates
         run: python .github/scripts/patch_minecraft_1_21_11.py project/heaven-hell-fabric
       - name: Patch Angel regeneration and race projectile abilities
