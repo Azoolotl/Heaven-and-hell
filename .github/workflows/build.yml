@@ -95,6 +95,8 @@ jobs:
         run: python .github/scripts/patch_sovereign_objective_surfaces.py project/heaven-hell-fabric
       - name: Register Sovereign summon, ambient and ultimate audio events
         run: python .github/scripts/patch_sovereign_audio.py project/heaven-hell-fabric
+      - name: Convert supplied Blockbench rigs and register animated Sovereign entities
+        run: python .github/scripts/patch_sovereign_models.py project/heaven-hell-fabric
       - name: Replace Sovereign weapons with the two-ability combat overhaul
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/SovereignWeaponService.java.gz.b64'); out=pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignWeaponService.java'); out.write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
