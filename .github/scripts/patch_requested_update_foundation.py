@@ -138,7 +138,7 @@ public final class TrustService {
         return !isTrusted(attacker.getUUID(), protectedPlayer.getUUID());
     }
 }
-'''''
+'''
 trust_path = java / "gameplay/TrustService.java"
 trust_path.parent.mkdir(parents=True, exist_ok=True)
 trust_path.write_text(trust)
