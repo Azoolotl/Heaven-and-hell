@@ -169,10 +169,8 @@ edit("api/KarmaService.java",
 
 # Give both Sovereigns an occasional gap-closing leap/dash instead of relying only on walking.
 edit("gameplay/SovereignBossService.java",
-     "        class_3222 target = nearestPlayer(boss, 48.0);\n        if (target != null) boss.method_5980(target);",
-     """        class_3222 target = nearestPlayer(boss, 48.0);
-        if (target != null) {
-            boss.method_5980(target);
+     "        if (runtime.age >= runtime.nextAttackAt && target != null) {",
+     """        if (target != null) {
             int mobilityInterval = runtime.seraphiel ? 100 : 80;
             if (runtime.age % mobilityInterval == 0) {
                 class_243 direction = target.method_73189().method_1020(boss.method_73189()).method_1029();
@@ -185,9 +183,9 @@ edit("gameplay/SovereignBossService.java",
                         boss.method_23317(), boss.method_23318() + 1.0, boss.method_23321(),
                         28, 0.55, 0.65, 0.55, 0.035);
             }
-        }""",
+        }
+        if (runtime.age >= runtime.nextAttackAt && target != null) {""",
      "Sovereign mobility")
-
 # Keep the objectives above the boss's collision volume; later placement refinement can
 # select nearby solid block faces once the custom node renderer is integrated.
 edit("gameplay/SovereignBossService.java",
