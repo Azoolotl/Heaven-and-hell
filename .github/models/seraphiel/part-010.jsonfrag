@@ -1,0 +1,1000 @@
+        "south": {
+          "uv": [
+            16,
+            418,
+            54,
+            440
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "west": {
+          "uv": [
+            826,
+            418,
+            832,
+            440
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "up": {
+          "uv": [
+            282,
+            831,
+            320,
+            837
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "down": {
+          "uv": [
+            238,
+            831,
+            276,
+            837
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        }
+      },
+      "rotation": [
+        0,
+        -6.5685,
+        -66.5611
+      ]
+    },
+    {
+      "name": "lower_r_primary_4_02",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "ef26a3ac-b8e3-504e-9005-8f7dd3c79a68",
+      "from": [
+        20.5656,
+        17.3861,
+        0.2792
+      ],
+      "to": [
+        39.8273,
+        26.3444,
+        2.1564
+      ],
+      "origin": [
+        30.1964,
+        21.8652,
+        1.2178
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            756,
+            602,
+            795,
+            620
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "east": {
+          "uv": [
+            44,
+            637,
+            48,
+            655
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "south": {
+          "uv": [
+            811,
+            602,
+            850,
+            620
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "west": {
+          "uv": [
+            52,
+            637,
+            56,
+            655
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "up": {
+          "uv": [
+            912,
+            853,
+            951,
+            857
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "down": {
+          "uv": [
+            869,
+            853,
+            908,
+            857
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        }
+      },
+      "rotation": [
+        0,
+        -6.3898,
+        -68.9389
+      ]
+    },
+    {
+      "name": "lower_r_primary_5",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "856fd679-4a7e-5c61-90f0-ab7c8d71c15a",
+      "from": [
+        3.7541,
+        31.7086,
+        -4.1193
+      ],
+      "to": [
+        30.6652,
+        41.4741,
+        -0.9175
+      ],
+      "origin": [
+        17.2096,
+        36.5914,
+        -2.5184
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            566,
+            70,
+            586
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "east": {
+          "uv": [
+            372,
+            566,
+            378,
+            586
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "south": {
+          "uv": [
+            86,
+            566,
+            140,
+            586
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "west": {
+          "uv": [
+            384,
+            566,
+            390,
+            586
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "up": {
+          "uv": [
+            789,
+            807,
+            843,
+            813
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "down": {
+          "uv": [
+            729,
+            807,
+            783,
+            813
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        }
+      },
+      "rotation": [
+        8,
+        0,
+        -67.25
+      ]
+    },
+    {
+      "name": "lower_r_tip_spar",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "005e9dde-e1b7-50b3-a6ad-3d6f3d725aee",
+      "from": [
+        32.4182,
+        31.7086,
+        -3.0787
+      ],
+      "to": [
+        68.4384,
+        34.27,
+        1.2437
+      ],
+      "origin": [
+        50.4283,
+        32.9894,
+        -0.9175
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            711,
+            843,
+            783,
+            848
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "east": {
+          "uv": [
+            1005,
+            843,
+            1014,
+            848
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "south": {
+          "uv": [
+            788,
+            843,
+            860,
+            848
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "west": {
+          "uv": [
+            5,
+            853,
+            14,
+            858
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "up": {
+          "uv": [
+            926,
+            747,
+            998,
+            756
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        },
+        "down": {
+          "uv": [
+            845,
+            747,
+            917,
+            756
+          ],
+          "texture": "05594d44-558f-5680-be81-f97b9e1416bb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -37.4
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "name": "root",
+      "origin": [
+        0,
+        0.171,
+        -6.5207
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "5b477a79-4c1d-56d7-a150-ef0bd40d681e",
+      "export": true,
+      "isOpen": true,
+      "visibility": true,
+      "children": [
+        {
+          "name": "pelvis",
+          "origin": [
+            0,
+            49.7988,
+            -6.5207
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "uuid": "2f4bdc1e-d4d9-5e66-94f2-3db6574fdb83",
+          "export": true,
+          "isOpen": true,
+          "visibility": true,
+          "children": [
+            "b4021b58-d61c-5f10-9000-c148362d2ab9",
+            "129ba6a2-2d34-50af-ae6c-f93349309824",
+            {
+              "name": "torso",
+              "origin": [
+                0,
+                54.6015,
+                -6.5207
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "uuid": "4b023b5d-8bf1-5894-a69e-011a71665496",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "438a18de-5414-5d66-925f-08aad7fdc1c1",
+                "164d23a5-0a05-5c60-9ab6-92f1bb467951",
+                "379f0e06-586c-537e-b4cd-ea99ae0b990e",
+                "dfb73229-e1b4-50dd-86df-f273c02ba694",
+                "b5bd25af-3da8-5135-80c0-4cb615de7ab1",
+                "4f4cb8d5-c2dc-5877-a609-7b50cd6ce93e",
+                "3e99f832-db1a-58e6-a31e-613bbeab1b4a",
+                "325fb2a3-7c6f-52f1-b518-b5e03dbbecb2",
+                "b5dc5f13-ef4a-518a-846c-793767604eb7",
+                "06a8a76a-6700-5ce4-84c4-3cadd91673bb",
+                "e8fccb7a-fa65-54c3-b0e6-68d8edbdee8d",
+                "fd31ec88-24de-59f6-b9e2-a29b3e3069b0",
+                "ec3ab159-5020-5f4c-ad96-37cb3cfdc61e",
+                "4b520a1c-bed1-5530-9281-56d07545e9ef",
+                "76128895-da33-5ceb-a6a1-a7a6b9957c88",
+                "e8fb67ad-4178-5ed5-b673-222ddec37057",
+                "9222725c-9258-5447-a936-8b6afb172a6c",
+                {
+                  "name": "head",
+                  "origin": [
+                    0,
+                    83.4176,
+                    -6.5207
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uuid": "0a467aae-e330-5e33-8da2-8bd8cec92072",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "9408ec39-2793-571e-b5e9-0b3c254ee969",
+                    "6b671430-86e9-590c-bfa2-a7badb0c229a",
+                    "21273db3-5e6d-5c20-a85b-94bed7d122ce",
+                    "d1227aa1-f071-5662-a811-98b5bb4d6377",
+                    "d358a552-5759-5794-a03f-f6bab9fcd733",
+                    "50d3edef-68f9-51f1-83e2-cbc20a50fc86",
+                    "658c604a-116a-5c44-97e0-4674260c43b4",
+                    "88d9d00c-9c83-5652-8599-53dd8c0cd0c4",
+                    "6b10dc9f-2f51-5afa-9893-857d89de2bf8",
+                    "c50357f8-f6d4-5d5c-9465-a59d8282d3b9",
+                    "e19e6e85-20fd-5c3f-9dda-c87daca23853",
+                    {
+                      "name": "halo",
+                      "origin": [
+                        0,
+                        112.2338,
+                        -6.5207
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "5c0de1df-4698-53d2-afa7-aa1509aef24f",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "a3bf4abe-e51a-55aa-b86d-5e918b976afe",
+                        "cdf413ba-511b-518d-93b1-a07e3f86dd30",
+                        "e59c6529-7363-5faf-a0c3-a95104bd5435",
+                        "3a9a1ca0-87e1-5170-8104-bce8bb51c579",
+                        "c1023008-0524-58c3-8939-82a71259067e",
+                        "e831cddc-4453-59e7-9b6b-7c0275ac6a5e",
+                        "8c8cf491-b0e4-5d4e-8729-723321d652f1",
+                        "1e6c8025-8f10-5e26-9aa1-c6d41c0d6c8d"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "arm_r",
+                  "origin": [
+                    14.4081,
+                    77.014,
+                    -6.5207
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uuid": "85f6ab9e-d72d-5153-89c5-1773d3f1e0e7",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "b5b8cfc0-9e1d-52c8-9f0d-7171da67efd0",
+                    "358c9322-43cc-5a2e-b3d5-afe4d9a93d97",
+                    "2b403f23-d1e0-531e-82bb-fd273418b44f",
+                    {
+                      "name": "forearm_r",
+                      "origin": [
+                        19.2108,
+                        60.2046,
+                        -6.5207
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        5
+                      ],
+                      "uuid": "a9520f8f-b5d0-5840-8120-0de6850211c6",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "a1c217ec-ed43-5bf5-9d6f-b3ca5fabec64",
+                        "647bf680-85ac-5686-ab52-3d509654c286",
+                        {
+                          "name": "hand_r",
+                          "origin": [
+                            20.1713,
+                            46.9172,
+                            -7.0009
+                          ],
+                          "rotation": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "uuid": "721fcaf1-f063-5148-8637-6b68d5bc55fd",
+                          "export": true,
+                          "isOpen": true,
+                          "visibility": true,
+                          "children": [
+                            "5d9ea027-8580-5854-a7e9-203bfea42b51"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "arm_l",
+                  "origin": [
+                    -14.4081,
+                    77.014,
+                    -6.5207
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uuid": "6a6b3e33-7135-5326-8e79-4c113800b34b",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "f12bfc40-b714-57f3-9674-6d483b4e1f88",
+                    "5ff89399-4007-5f94-9c95-66e8c61c8140",
+                    "2e5f1728-14d8-5b8e-bca3-0f9e0f6c97c4",
+                    {
+                      "name": "forearm_l",
+                      "origin": [
+                        -19.2108,
+                        60.2046,
+                        -6.5207
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        -5
+                      ],
+                      "uuid": "bdb2034f-5022-5419-8ef3-8b7b9a6134d4",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "103968da-64e8-516c-b010-d4e0e9f5f8a7",
+                        "67ae8530-f91b-5bea-9959-ca5a58d6cbaa",
+                        {
+                          "name": "hand_l",
+                          "origin": [
+                            -20.1713,
+                            46.9172,
+                            -7.0009
+                          ],
+                          "rotation": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "uuid": "a3c414c2-54a6-52e4-bc1b-71a5bdb21e97",
+                          "export": true,
+                          "isOpen": true,
+                          "visibility": true,
+                          "children": [
+                            "1d885663-04ae-5b27-bd1b-7ff2eb990d24"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "wing_upper_r",
+                  "origin": [
+                    12.8072,
+                    78.6149,
+                    0.6834
+                  ],
+                  "rotation": [
+                    0,
+                    -12,
+                    0
+                  ],
+                  "uuid": "dd7dc382-e704-5d13-860f-801e7cd516cb",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "c5f4937b-784f-58e4-af02-2c66583d4630",
+                    {
+                      "name": "wing_upper_tip_r",
+                      "origin": [
+                        38.4215,
+                        104.2293,
+                        0.6834
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "f99dd332-b5a4-5ad5-83e0-3e820417f637",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "fb5ac674-6084-5457-8543-d86b630b82e2",
+                        "978aeedb-4207-5c0c-a772-aad757ec9550",
+                        "64a16731-9b81-59fd-ab9b-6ff56205e91f",
+                        "d725ca3d-1fce-5ba2-b3d0-8d4c6cc8e13e",
+                        "8ae29eee-0931-576a-94ce-b7d630709049",
+                        "1d862b63-89e8-5561-b384-8f3d46652aa0",
+                        "e6383291-96f4-5bb2-b253-825d7dd89b66",
+                        "c95d113d-f256-5ffd-b51d-620066bc7fea"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "wing_upper_l",
+                  "origin": [
+                    -12.8072,
+                    78.6149,
+                    0.6834
+                  ],
+                  "rotation": [
+                    0,
+                    12,
+                    0
+                  ],
+                  "uuid": "6ba5b036-2e06-5791-ac44-916bc69ef25e",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "230905ee-1f8e-5895-bef3-35c0fcae2c91",
+                    {
+                      "name": "wing_upper_tip_l",
+                      "origin": [
+                        -38.4215,
+                        104.2293,
+                        0.6834
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "3b8a862d-4337-5147-a3f8-5a8afc9651a7",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "6601b4c2-6162-5b07-ac21-caf29d80e5c3",
+                        "5a464deb-1e57-5d7e-b3c9-d6ead2f7a6a0",
+                        "4268f6a2-cf67-5048-9f75-4110c63bfbd8",
+                        "c311deed-cf9a-5ea5-b74f-f3ab7edc6daa",
+                        "10b4581d-581e-5d42-adcf-70b86f5025b6",
+                        "aa4453ba-7b5f-58b9-a449-727825abed67",
+                        "5c6f1df9-a03e-58c6-bb64-cdcfecb6faa3",
+                        "9e9fbda6-9647-582f-946f-9736af453586"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "wing_middle_r",
+                  "origin": [
+                    11.2063,
+                    64.2069,
+                    -0.1171
+                  ],
+                  "rotation": [
+                    0,
+                    -7,
+                    0
+                  ],
+                  "uuid": "33eddd02-6275-5bdd-8949-20bd9f65352b",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "49a63008-81ed-52de-a5a7-7423f30131aa",
+                    {
+                      "name": "wing_middle_tip_r",
+                      "origin": [
+                        43.2242,
+                        77.014,
+                        -0.1171
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "09cb23f8-1996-5a5c-9488-e62ca1f2933a",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "62b0e245-2a7b-59d3-86d0-01c659072d58",
+                        "1762b2e2-a02e-5fa3-8c54-cd28acf1eefb",
+                        "50fd930b-0c86-5d84-aa5a-889a75f571fa",
+                        "0614cf7b-f392-5560-8bd9-7410f47ae1ea",
+                        "0e2c3f6b-d620-5210-a5c5-6e2104816b93",
+                        "bde4a8fa-ae77-5598-ac95-307650a3b4ba",
+                        "673bb28f-bf79-5df4-a6e6-b2fa64df4e39",
+                        "e8a664fd-7c54-5d60-8a66-49bac717a440"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "wing_middle_l",
+                  "origin": [
+                    -11.2063,
+                    64.2069,
+                    -0.1171
+                  ],
+                  "rotation": [
+                    0,
+                    7,
+                    0
+                  ],
+                  "uuid": "15ae8046-9111-56a4-b666-3032bb447da9",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "448a2acf-1008-58c0-8251-eb2859fda92e",
+                    {
+                      "name": "wing_middle_tip_l",
+                      "origin": [
+                        -43.2242,
+                        77.014,
+                        -0.1171
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "00466e24-9e05-5fc4-9e14-0c32f2629ebc",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "0309a7cc-dac9-56ee-8e46-2c20a8cf31e1",
+                        "39a80a8c-68da-5968-98d7-70cf81aaacfe",
+                        "588ab104-f76f-5533-9b3b-77c0d4c60bcb",
+                        "d4faf4d4-aefe-52ef-9162-b8bba2ddbad6",
+                        "28a95a62-49b9-58ab-9546-3c564e12f1db",
+                        "0c394278-80b3-580e-bb8a-d44e5d6ae34e",
+                        "b99e2259-f723-54e2-9813-3affb3990e68",
+                        "10a6ecba-c91f-54ab-b18a-584baffd26b4"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "thigh_r",
+              "origin": [
+                6.5637,
+                46.597,
+                -6.5207
+              ],
+              "rotation": [
+                0,
+                0,
+                3
+              ],
+              "uuid": "ab5959bd-8858-5ddf-bcb6-c06673779330",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "06ee1ded-d775-50bc-a5b1-6152bbf9af8f",
+                {
+                  "name": "shin_r",
+                  "origin": [
+                    7.204,
+                    29.7876,
+                    -6.5207
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uuid": "586d1e7a-cc60-5fd9-aa4b-84cb10b78346",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "2c02f3ab-72bc-5c43-97e0-a036ada4dc49",
+                    "c865ece2-4c2f-5bd9-8c55-8957a4e2734d",
+                    "ea79b5dc-c01d-56bf-8b77-42b06cb5cf32",
+                    "b7bdd40b-5b0a-5ee2-8efa-04e7f6b59e8c",
+                    {
+                      "name": "foot_r",
+                      "origin": [
+                        7.6843,
+                        8.4957,
+                        -6.5207
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "ed81dc03-d935-5654-8f8b-94ace7a75695",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "8b73f4b5-d14c-5757-acac-dab2502bc982"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "thigh_l",
+              "origin": [
+                -6.5637,
+                46.597,
+                -6.5207
+              ],
+              "rotation": [
+                0,
+                0,
+                -3
+              ],
+              "uuid": "4f6900c9-b855-51de-902d-bc46d783f8c8",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "fbb4f233-b7fe-5392-96fb-d28683df8bc0",
+                {
+                  "name": "shin_l",
+                  "origin": [
+                    -7.204,
+                    29.7876,
+                    -6.5207
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uuid": "cee5272b-dd05-557a-8e7c-afde77a18162",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "34994414-cb48-532d-a84c-6835ece0c4e3",
+                    "041a883e-560d-56ac-8efd-a3215197fe74",
+                    "bca28992-5f0a-578d-a738-55aca3dc9594",
+                    "e59924e6-7317-545f-ae13-a83549b82e2f",
+                    {
+                      "name": "foot_l",
+                      "origin": [
+                        -7.6843,
+                        8.4957,
+                        -6.5207
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "uuid": "5f762cc3-148a-57f1-bbe0-93b8572bc51d",
+                      "export": true,
+                      "isOpen": true,
+                      "visibility": true,
+                      "children": [
+                        "3939b47c-87e2-5dad-86d3-59e0f442367a"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "tasset_r",
+              "origin": [
+                9.6054,
+                48.1979,
+                -11.3234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "uuid": "7ad7b402-b996-5e4a-8a8e-fd336ddba0f0",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "ab500e1a-e815-5f9f-8526-0a10c6ab06e0",
+                "18e95009-3056-55f7-b40b-0b7a0c8e2559"
+              ]
+            },
+            {
+              "name": "tasset_l",
+              "origin": [
+                -9.6054,
+                48.1979,
+                -11.3234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "uuid": "2078adf2-a458-504f-9d9a-56e235d6bd0d",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "b253cfde-93a6-5adc-b463-68f16ac26c15",
+                "7193a45d-3604-54aa-89d7-82c9df928b3f"
+              ]
+            },
+            {
+              "name": "tabard",
+              "origin": [
+                0,
+                49.7988,
+                -14.0449
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "uuid": "2fb81abb-b164-579f-82da-31de27803eec",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "02216f30-ebb6-54cc-8f8c-a21ac8052c0f",
+                "2aa8c3ab-1201-5424-8422-97f927027e9c",
+                "eeda0d82-bf55-5156-9202-d5e9c572ea42",
+                "4da4787d-7ed4-5e58-be8f-c4997f2abc9e",
+                "d585f19f-d9e0-5601-8655-23fd6eebda21",
+                "75d6dc90-49ab-582e-b1c3-34d0077db614",
+                "6e82e48d-37a6-52e4-baf0-102c88eead5f"
+              ]
+            },
+            {
+              "name": "rear_mantle",
+              "origin": [
+                0,
+                48.1979,
+                -0.4372
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "uuid": "7b96435d-ef34-5d39-804d-89bcb15eae4c",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "45c399a3-53f9-5e59-8f1c-eae95d885048"
+              ]
+            },
+            {
+              "name": "wing_lower_r",
+              "origin": [
+                9.6054,
+                49.7988,
+                -0.9175
+              ],
+              "rotation": [
+                0,
+                -18,
+                0
+              ],
+              "uuid": "1edf1630-8c14-5ab0-aa30-87bc53e945be",
+              "export": true,
+              "isOpen": true,
+              "visibility": true,
+              "children": [
+                "107e0223-7912-5d97-83b4-84ac18d043aa",
+                {
+                  "name": "wing_lower_tip_r",
+                  "origin": [
+                    36.8206,
+                    43.3952,
+                    -0.9175
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uuid": "841125ef-3652-5d26-b503-8ae05f7ecff6",
+                  "export": true,
+                  "isOpen": true,
+                  "visibility": true,
+                  "children": [
+                    "005e9dde-e1b7-50b3-a6ad-3d6f3d725aee",
+                    "3f70bdb3-235b-576e-9cd8-a9a3020de35c",
+                    "7c9e3549-bbfc-5944-bf5c-10691e425e03",
+                    "856fd679-4a7e-5c61-90f0-ab7c8d71c15a",
+                    "969230ae-c7ae-5219-aa22-5cb668cd6034",
+                    "6d8a0eaf-81c7-59bb-8722-37588847eacf",
+                    "425d64a0-e698-50d7-a2fa-29e5721bf0ea",
+                    "ef26a3ac-b8e3-504e-9005-8f7dd3c79a68"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "wing_lower_l",
+              "origin": [
+                -9.6054,
+                49.7988,
