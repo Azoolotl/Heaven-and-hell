@@ -1,0 +1,1000 @@
+      "name": "great_horn_l_02",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "b768d346-b0fa-5c79-9942-686140a5512e",
+      "from": [
+        13.1117,
+        86.3531,
+        -7.1529
+      ],
+      "to": [
+        18.494,
+        94.2834,
+        -1.4694
+      ],
+      "origin": [
+        15.8027,
+        90.3182,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            555,
+            543,
+            566,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            533,
+            543,
+            544,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            577,
+            543,
+            588,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            599,
+            543,
+            610,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            739,
+            605,
+            750,
+            616
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            717,
+            605,
+            728,
+            616
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        2.8663
+      ]
+    },
+    {
+      "name": "great_horn_l_03",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "90039fbd-97af-54fb-a0fe-44d8c36251ba",
+      "from": [
+        18.3768,
+        87.0685,
+        -6.8666
+      ],
+      "to": [
+        23.7554,
+        94.695,
+        -1.7557
+      ],
+      "origin": [
+        21.0661,
+        90.8818,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            171,
+            575,
+            182,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            259,
+            575,
+            269,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            193,
+            575,
+            204,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            279,
+            575,
+            289,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            267,
+            631,
+            278,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            246,
+            631,
+            257,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        9.3584
+      ]
+    },
+    {
+      "name": "great_horn_l_04",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "ff3fc7c5-e199-5d62-ae38-25cf33e1ac65",
+      "from": [
+        23.4313,
+        88.8567,
+        -6.5805
+      ],
+      "to": [
+        28.7857,
+        95.8328,
+        -2.0419
+      ],
+      "origin": [
+        26.1087,
+        92.3448,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            675,
+            575,
+            686,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            763,
+            575,
+            772,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            697,
+            575,
+            708,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            781,
+            575,
+            790,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            850,
+            631,
+            861,
+            640
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            830,
+            631,
+            841,
+            640
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        23.0316
+      ]
+    },
+    {
+      "name": "great_horn_l_05",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "67a6d490-b855-5b07-a6c1-1348e743bfe6",
+      "from": [
+        27.273,
+        92.5394,
+        -6.2942
+      ],
+      "to": [
+        32.4789,
+        98.5861,
+        -2.3281
+      ],
+      "origin": [
+        29.876,
+        95.5627,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            448,
+            605,
+            458,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            600,
+            605,
+            608,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            468,
+            605,
+            478,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            616,
+            605,
+            624,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            860,
+            651,
+            870,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            842,
+            651,
+            852,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        58.4974
+      ]
+    },
+    {
+      "name": "great_horn_l_06",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "d28c0fef-0607-5d00-b66a-cacf29a03d1d",
+      "from": [
+        27.9503,
+        97.8445,
+        -6.008
+      ],
+      "to": [
+        33.2683,
+        102.7501,
+        -2.6142
+      ],
+      "origin": [
+        30.6092,
+        100.2971,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            288,
+            631,
+            299,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            414,
+            631,
+            421,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            309,
+            631,
+            320,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            428,
+            631,
+            435,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            327,
+            668,
+            338,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            309,
+            668,
+            320,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -76.6165
+      ]
+    },
+    {
+      "name": "great_horn_l_07",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "673def0a-ddad-53ab-afce-435cc5fefe08",
+      "from": [
+        25.8648,
+        103.2504,
+        -5.7217
+      ],
+      "to": [
+        31.239,
+        106.8709,
+        -2.9005
+      ],
+      "origin": [
+        28.5519,
+        105.0606,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            345,
+            668,
+            356,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            453,
+            668,
+            459,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            363,
+            668,
+            374,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            465,
+            668,
+            471,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            335,
+            682,
+            346,
+            688
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            318,
+            682,
+            329,
+            688
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -56.7713
+      ]
+    },
+    {
+      "name": "great_horn_l_08",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "625fedd1-0fc7-5ec3-8554-00105dcea87b",
+      "from": [
+        22.6358,
+        108.1159,
+        -5.4356
+      ],
+      "to": [
+        28.0169,
+        110.3746,
+        -3.1867
+      ],
+      "origin": [
+        25.3261,
+        109.2452,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            694,
+            73,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            172,
+            694,
+            176,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            78,
+            694,
+            89,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            180,
+            694,
+            184,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            808,
+            694,
+            819,
+            698
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            793,
+            694,
+            804,
+            698
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -47.9804
+      ]
+    },
+    {
+      "name": "great_horn_r_01",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "c96a6d70-bd40-568b-85b4-edabb5dcb2d5",
+      "from": [
+        -13.1939,
+        86.3229,
+        -7.439
+      ],
+      "to": [
+        -7.8108,
+        94.1431,
+        -1.1832
+      ],
+      "origin": [
+        -10.5023,
+        90.2331,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            621,
+            543,
+            632,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            437,
+            543,
+            450,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            643,
+            543,
+            654,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            463,
+            543,
+            476,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            367,
+            605,
+            378,
+            618
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            345,
+            605,
+            356,
+            618
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        1.0218
+      ]
+    },
+    {
+      "name": "great_horn_r_02",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "12b40552-5976-58fa-aa3f-c953df0ac37d",
+      "from": [
+        -18.4939,
+        86.3531,
+        -7.1529
+      ],
+      "to": [
+        -13.1116,
+        94.2834,
+        -1.4694
+      ],
+      "origin": [
+        -15.8027,
+        90.3182,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            687,
+            543,
+            698,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            665,
+            543,
+            676,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            709,
+            543,
+            720,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            731,
+            543,
+            742,
+            559
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            783,
+            605,
+            794,
+            616
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            761,
+            605,
+            772,
+            616
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -2.8663
+      ]
+    },
+    {
+      "name": "great_horn_r_03",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "37d9f527-9903-5291-8864-0d3b916e24c2",
+      "from": [
+        -23.7555,
+        87.0685,
+        -6.8666
+      ],
+      "to": [
+        -18.3769,
+        94.695,
+        -1.7557
+      ],
+      "origin": [
+        -21.0661,
+        90.8818,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            215,
+            575,
+            226,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            299,
+            575,
+            309,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            237,
+            575,
+            248,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            319,
+            575,
+            329,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            351,
+            631,
+            362,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            330,
+            631,
+            341,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -9.3584
+      ]
+    },
+    {
+      "name": "great_horn_r_04",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "2047bc75-4ea7-5810-9459-67d33af4f554",
+      "from": [
+        -28.7858,
+        88.8567,
+        -6.5805
+      ],
+      "to": [
+        -23.4314,
+        95.8328,
+        -2.0419
+      ],
+      "origin": [
+        -26.1087,
+        92.3448,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            719,
+            575,
+            730,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            799,
+            575,
+            808,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            741,
+            575,
+            752,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            817,
+            575,
+            826,
+            589
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            890,
+            631,
+            901,
+            640
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            870,
+            631,
+            881,
+            640
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -23.0316
+      ]
+    },
+    {
+      "name": "great_horn_r_05",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "6db61478-deee-544a-936d-96f231ee96b9",
+      "from": [
+        -32.4788,
+        92.5394,
+        -6.2942
+      ],
+      "to": [
+        -27.2729,
+        98.5861,
+        -2.3281
+      ],
+      "origin": [
+        -29.876,
+        95.5627,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            488,
+            605,
+            498,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            632,
+            605,
+            640,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            508,
+            605,
+            518,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            648,
+            605,
+            656,
+            617
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            896,
+            651,
+            906,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            878,
+            651,
+            888,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        -58.4974
+      ]
+    },
+    {
+      "name": "great_horn_r_06",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "ce3d531b-9f65-5ab5-9135-c909f92fe995",
+      "from": [
+        -33.2683,
+        97.8445,
+        -6.008
+      ],
+      "to": [
+        -27.9503,
+        102.7501,
+        -2.6142
+      ],
+      "origin": [
+        -30.6092,
