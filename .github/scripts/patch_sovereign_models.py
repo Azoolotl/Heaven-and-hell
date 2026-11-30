@@ -220,6 +220,7 @@ repositories {
 }
 
 dependencies {
+    implementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"
     modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"
 }
 """
