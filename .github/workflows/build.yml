@@ -121,6 +121,7 @@ jobs:
           python -c "from pathlib import Path; p=Path('.github/scripts/lumi-polish'); s=''.join((p/f'part-{i:02d}').read_text() for i in range(7)); (p/'payload.b64').write_text(s)"
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/lumi-polish/payload.b64'); pathlib.Path('.github/scripts/lumi-polish/patch_sovereign_polish.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text(),validate=True)))"
           python .github/scripts/lumi-polish/patch_sovereign_polish.py project/heaven-hell-fabric
+          python -c "from pathlib import Path; p=Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignCinematicService.java'); s=p.read_text(); old='                if (!boss.hurt(sequence.source, Math.max(1000.0F, boss.getMaxHealth() * 4.0F))) {\\n                    FINISHING_DEATH.remove(boss.getUUID());\\n                }'; new='                boss.hurt(sequence.source, Math.max(1000.0F, boss.getMaxHealth() * 4.0F));\\n                FINISHING_DEATH.remove(boss.getUUID());'; assert old in s, 'Expected void-return hurt compatibility block was not found'; p.write_text(s.replace(old,new,1))"
       - name: Create patched source archive
         run: |
           cd project
