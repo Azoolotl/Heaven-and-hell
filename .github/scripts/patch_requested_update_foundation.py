@@ -21,14 +21,14 @@ import com.mojang.brigadier.arguments.StringArgumentType;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
-import net.minecraft.class_1282;
-import net.minecraft.class_1309;
-import net.minecraft.class_2170;
-import net.minecraft.class_2186;
-import net.minecraft.class_2561;
-import net.minecraft.class_3222;
-import net.minecraft.class_5218;
+import net.minecraft.commands.Commands;
+import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.level.storage.LevelResource;
 import java.io.IOException;
 import java.lang.reflect.Type;
 import java.nio.file.Files;
@@ -49,26 +49,26 @@ public final class TrustService {
 
     public static void register() {
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(class_2170.method_9247("trust")
-                .then(class_2170.method_9244("player", class_2186.method_9305()).executes(ctx -> {
-                    class_3222 actor = ctx.getSource().method_9207();
-                    class_3222 target = class_2186.method_9315(ctx, "player");
+            dispatcher.register(Commands.literal("trust")
+                .then(Commands.argument("player", EntityArgument.player()).executes(ctx -> {
+                    ServerPlayer actor = ctx.getSource().getPlayerOrException();
+                    ServerPlayer target = EntityArgument.getPlayer(ctx, "player");
                     if (actor == target) {
-                        actor.method_7353(class_2561.method_43470("You cannot trust yourself."), false);
+                        actor.sendSystemMessage(Component.literal("You cannot trust yourself."));
                         return 0;
                     }
-                    trust(actor.method_5667(), target.method_5667());
-                    actor.method_7353(class_2561.method_43470("§aYou will no longer harm " + target.method_5477().getString() + "."), false);
+                    trust(actor.getUUID(), target.getUUID());
+                    actor.sendSystemMessage(Component.literal("§aYou will no longer harm " + target.getName().getString() + "."));
                     return 1;
                 })));
-            dispatcher.register(class_2170.method_9247("untrust")
-                .then(class_2170.method_9244("player", class_2186.method_9305()).executes(ctx -> {
-                    class_3222 actor = ctx.getSource().method_9207();
-                    class_3222 target = class_2186.method_9315(ctx, "player");
-                    boolean removed = untrust(actor.method_5667(), target.method_5667());
-                    actor.method_7353(class_2561.method_43470(removed
-                        ? "§eYou may now harm " + target.method_5477().getString() + "."
-                        : "§7That player was not trusted."), false);
+            dispatcher.register(Commands.literal("untrust")
+                .then(Commands.argument("player", EntityArgument.player()).executes(ctx -> {
+                    ServerPlayer actor = ctx.getSource().getPlayerOrException();
+                    ServerPlayer target = EntityArgument.getPlayer(ctx, "player");
+                    boolean removed = untrust(actor.getUUID(), target.getUUID());
+                    actor.sendSystemMessage(Component.literal(removed
+                        ? "§eYou may now harm " + target.getName().getString() + "."
+                        : "§7That player was not trusted."));
                     return 1;
                 })));
         });
@@ -78,7 +78,7 @@ public final class TrustService {
     }
 
     private static synchronized void load(MinecraftServer server) {
-        file = server.method_27050(class_5218.field_24188).resolve("data/heavenhell_trust.json");
+        file = server.getWorldPath(LevelResource.ROOT).resolve("data/heavenhell_trust.json");
         TRUSTED.clear();
         if (!Files.exists(file)) return;
         try {
@@ -132,13 +132,13 @@ public final class TrustService {
         return TRUSTED.getOrDefault(owner, Set.of()).contains(target);
     }
 
-    private static boolean allowDamage(class_1309 victim, class_1282 source, float amount) {
-        if (!(victim instanceof class_3222 protectedPlayer)) return true;
-        if (!(source.method_5529() instanceof class_3222 attacker)) return true;
-        return !isTrusted(attacker.method_5667(), protectedPlayer.method_5667());
+    private static boolean allowDamage(LivingEntity victim, DamageSource source, float amount) {
+        if (!(victim instanceof ServerPlayer protectedPlayer)) return true;
+        if (!(source.getEntity() instanceof ServerPlayer attacker)) return true;
+        return !isTrusted(attacker.getUUID(), protectedPlayer.getUUID());
     }
 }
-'''
+'''''
 trust_path = java / "gameplay/TrustService.java"
 trust_path.parent.mkdir(parents=True, exist_ok=True)
 trust_path.write_text(trust)
@@ -159,7 +159,7 @@ edit("api/KarmaService.java",
      """        int amount = Math.max(-100, Math.min(100, requestedAmount));
         if (event == KarmaEvent.PLAYER_KILL && target != null) {
             Race killerRace = data.race;
-            Race victimRace = HeavenHell.DATA.get(target.method_5667()).race;
+            Race victimRace = HeavenHell.DATA.get(target.getUUID()).race;
             int pvpDelta = Math.max(1, Math.abs(HeavenHell.CONFIG.karmaPlayerKill));
             amount = victimRace == Race.DEMON ? pvpDelta
                     : victimRace == Race.ANGEL ? -pvpDelta
@@ -168,20 +168,25 @@ edit("api/KarmaService.java",
      "race-specific PvP karma")
 
 # Give both Sovereigns an occasional gap-closing leap/dash instead of relying only on walking.
+# Ensure named Mojang-mapped imports for the mobility effect.
+boss_file = java / "gameplay/SovereignBossService.java"
+boss_source = boss_file.read_text()
+for imp in ["import net.minecraft.world.phys.Vec3;\n", "import net.minecraft.server.level.ServerLevel;\n", "import net.minecraft.core.particles.ParticleTypes;\n"]:
+    if imp.strip() not in boss_source:
+        boss_source = boss_source.replace("package com.kuku.heavenhell.gameplay;\n", "package com.kuku.heavenhell.gameplay;\n\n" + imp, 1)
+boss_file.write_text(boss_source)
+
 edit("gameplay/SovereignBossService.java",
      "        if (runtime.age >= runtime.nextAttackAt && target != null) {",
      """        if (target != null) {
             int mobilityInterval = runtime.seraphiel ? 100 : 80;
             if (runtime.age % mobilityInterval == 0) {
-                class_243 direction = target.method_73189().method_1020(boss.method_73189()).method_1029();
+                Vec3 direction = target.position().subtract(boss.position()).normalize();
                 double horizontalBoost = runtime.seraphiel ? 0.62 : 0.82;
                 double verticalBoost = runtime.seraphiel ? 0.48 : 0.34;
-                boss.method_18799(boss.method_18798().method_1019(direction.method_1021(horizontalBoost))
-                        .method_1031(0.0, verticalBoost, 0.0));
-                ((class_3218) boss.method_73183()).method_65096(
-                        runtime.seraphiel ? class_2398.field_11207 : class_2398.field_22246,
-                        boss.method_23317(), boss.method_23318() + 1.0, boss.method_23321(),
-                        28, 0.55, 0.65, 0.55, 0.035);
+                boss.setDeltaMovement(boss.getDeltaMovement().add(direction.scale(horizontalBoost)).add(0.0, verticalBoost, 0.0));
+                ((ServerLevel) boss.level()).sendParticles(runtime.seraphiel ? ParticleTypes.END_ROD : ParticleTypes.SOUL_FIRE_FLAME,
+                        boss.getX(), boss.getY() + 1.0, boss.getZ(), 28, 0.55, 0.65, 0.55, 0.035);
             }
         }
         if (runtime.age >= runtime.nextAttackAt && target != null) {""",
