@@ -116,8 +116,9 @@ jobs:
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_weapon_models.py.gz.b64'); pathlib.Path('.github/scripts/patch_weapon_models.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python .github/scripts/patch_weapon_models.py project/heaven-hell-fabric
-      - name: Add Sovereign cinematics, relic resonance, and admin-only encounters
+      - name: Reassemble and apply Sovereign polish — admin-only events, 3D weapons, boss cinematics and relic awakening
         run: |
+          python -c "from pathlib import Path; p=Path('.github/scripts'); s=''.join((p/f'patch_sovereign_polish.py.gz.b64.chunk-{i:02d}').read_text() for i in range(5)); (p/'patch_sovereign_polish.py.gz.b64').write_text(s)"
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_polish.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_polish.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python .github/scripts/patch_sovereign_polish.py project/heaven-hell-fabric
       - name: Create patched source archive
