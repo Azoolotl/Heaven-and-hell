@@ -200,15 +200,13 @@ for entity_name, folder, count in (
     (resources / f"textures/entity/{entity_name}.png").write_bytes(atlas)
     print(f"{entity_name}: {bone_count} bones, {cube_count} cubes, {animation_count} animations, {len(atlas)} texture bytes")
 
-# GeckoLib 5.4.6 is the matching Fabric release for Minecraft 1.21.11.
+# GeckoLib 5.4.6 Fabric artifact for Minecraft 1.21.11.
 gradle_file = root / "build.gradle"
 if not gradle_file.exists():
     raise SystemExit("Expected Groovy build.gradle was not found")
 gradle = gradle_file.read_text(encoding="utf-8")
-dependency = 'modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"'
-if dependency not in gradle:
-    gradle += """
 
+repository_block = """
 repositories {
     maven {
         name = "GeckoLib"
@@ -218,13 +216,22 @@ repositories {
         }
     }
 }
-
-dependencies {
-    implementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"
-    modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"
-}
 """
-    gradle_file.write_text(gradle, encoding="utf-8")
+compile_dependency = 'implementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"'
+mod_dependency = 'modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"'
+if "name = \"GeckoLib\"" not in gradle:
+    gradle += chr(10) + repository_block
+if compile_dependency not in gradle:
+    gradle += chr(10) + "dependencies {\\n    " + compile_dependency + "\\n}\\n"
+if mod_dependency not in gradle:
+    gradle += chr(10) + "dependencies {\\n    " + mod_dependency + "\\n}\\n"
+if compile_dependency not in gradle or mod_dependency not in gradle:
+    raise SystemExit("Failed to inject both GeckoLib dependency configurations")
+gradle_file.write_text(gradle, encoding="utf-8")
+print("GeckoLib wiring verified in build.gradle:")
+for number, line in enumerate(gradle.splitlines(), 1):
+    if "GeckoLib" in line or "geckolib" in line.lower():
+        print(f"  {number}: {line}")
 
 # Declare GeckoLib as a required runtime mod dependency.
 metadata_path = root / "src/main/resources/fabric.mod.json"
