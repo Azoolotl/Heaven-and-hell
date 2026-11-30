@@ -1,5 +1,5 @@
 name: Build Heaven & Hell — Sovereigns validation
-# Rebuild after upstream GeckoLib Maven dependency fix
+# Rebuild after GeckoLib compile-classpath adjustment
 
 on:
   push:
