@@ -205,26 +205,22 @@ gradle_file = root / "build.gradle"
 if not gradle_file.exists():
     raise SystemExit("Expected Groovy build.gradle was not found")
 gradle = gradle_file.read_text(encoding="utf-8")
-dependency = 'modImplementation "maven.modrinth:8BmcQJ2H:OUCukQHN"'
+dependency = 'modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"'
 if dependency not in gradle:
     gradle += """
 
 repositories {
-    exclusiveContent {
-        forRepository {
-            maven {
-                name = "Modrinth"
-                url = "https://api.modrinth.com/maven"
-            }
-        }
-        filter {
-            includeGroup "maven.modrinth"
+    maven {
+        name = "GeckoLib"
+        url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/"
+        content {
+            includeGroup "software.bernie.geckolib"
         }
     }
 }
 
 dependencies {
-    modImplementation "maven.modrinth:8BmcQJ2H:OUCukQHN"
+    modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"
 }
 """
     gradle_file.write_text(gradle, encoding="utf-8")
