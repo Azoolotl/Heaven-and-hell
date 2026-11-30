@@ -293,13 +293,13 @@ mob_dir.mkdir(parents=True, exist_ok=True)
 
 seraphiel_java = r'''package com.kuku.heavenhell.entities.mob;
 
-import com.geckolib.animatable.GeoEntity;
-import com.geckolib.animatable.instance.AnimatableInstanceCache;
-import com.geckolib.animatable.manager.AnimatableManager;
-import com.geckolib.animation.AnimationController;
-import com.geckolib.animation.RawAnimation;
-import com.geckolib.animation.object.PlayState;
-import com.geckolib.util.GeckoLibUtil;
+import software.bernie.geckolib.animatable.GeoEntity;
+import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.animation.AnimatableManager;
+import software.bernie.geckolib.animation.AnimationController;
+import software.bernie.geckolib.animation.RawAnimation;
+import software.bernie.geckolib.animation.PlayState;
+import software.bernie.geckolib.util.GeckoLibUtil;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.PathfinderMob;
@@ -365,13 +365,13 @@ public final class SeraphielEntity extends PathfinderMob implements GeoEntity {
 
 malachar_java = r'''package com.kuku.heavenhell.entities.mob;
 
-import com.geckolib.animatable.GeoEntity;
-import com.geckolib.animatable.instance.AnimatableInstanceCache;
-import com.geckolib.animatable.manager.AnimatableManager;
-import com.geckolib.animation.AnimationController;
-import com.geckolib.animation.RawAnimation;
-import com.geckolib.animation.object.PlayState;
-import com.geckolib.util.GeckoLibUtil;
+import software.bernie.geckolib.animatable.GeoEntity;
+import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.animation.AnimatableManager;
+import software.bernie.geckolib.animation.AnimationController;
+import software.bernie.geckolib.animation.RawAnimation;
+import software.bernie.geckolib.animation.PlayState;
+import software.bernie.geckolib.util.GeckoLibUtil;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.PathfinderMob;
@@ -452,9 +452,9 @@ client_source = client.read_text(encoding="utf-8")
 if "import com.kuku.heavenhell.entities.HeavenHellEntities;" not in client_source:
     client_source = client_source.replace("import com.kuku.heavenhell.HeavenHell;\n",
         "import com.kuku.heavenhell.HeavenHell;\nimport com.kuku.heavenhell.entities.HeavenHellEntities;\n", 1)
-if "import com.geckolib.renderer.GeoEntityRenderer;" not in client_source:
+if "import software.bernie.geckolib.renderer.GeoEntityRenderer;" not in client_source:
     client_source = client_source.replace("import com.kuku.heavenhell.entities.HeavenHellEntities;\n",
-        "import com.kuku.heavenhell.entities.HeavenHellEntities;\nimport com.geckolib.renderer.GeoEntityRenderer;\n", 1)
+        "import com.kuku.heavenhell.entities.HeavenHellEntities;\nimport software.bernie.geckolib.renderer.GeoEntityRenderer;\n", 1)
 if "import net.minecraft.client.renderer.entity.EntityRenderers;" not in client_source:
     client_source = client_source.replace("import net.fabricmc.api.ClientModInitializer;\n",
         "import net.fabricmc.api.ClientModInitializer;\nimport net.minecraft.client.renderer.entity.EntityRenderers;\n", 1)
