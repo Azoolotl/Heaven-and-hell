@@ -222,9 +222,9 @@ mod_dependency = 'modImplementation "software.bernie.geckolib:geckolib-fabric-1.
 if "name = \"GeckoLib\"" not in gradle:
     gradle += chr(10) + repository_block
 if compile_dependency not in gradle:
-    gradle += chr(10) + "dependencies {\\n    " + compile_dependency + "\\n}\\n"
+    gradle += chr(10) + "dependencies {" + chr(10) + "    " + compile_dependency + chr(10) + "}" + chr(10)
 if mod_dependency not in gradle:
-    gradle += chr(10) + "dependencies {\\n    " + mod_dependency + "\\n}\\n"
+    gradle += chr(10) + "dependencies {" + chr(10) + "    " + mod_dependency + chr(10) + "}" + chr(10)
 if compile_dependency not in gradle or mod_dependency not in gradle:
     raise SystemExit("Failed to inject both GeckoLib dependency configurations")
 gradle_file.write_text(gradle, encoding="utf-8")
