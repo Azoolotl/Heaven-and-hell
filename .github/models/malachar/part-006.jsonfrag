@@ -1,0 +1,1000 @@
+        100.2971,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            372,
+            631,
+            383,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            442,
+            631,
+            449,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            393,
+            631,
+            404,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            456,
+            631,
+            463,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            399,
+            668,
+            410,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            381,
+            668,
+            392,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        76.6165
+      ]
+    },
+    {
+      "name": "great_horn_r_07",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "e5e1c8ed-cbe0-5a68-a2b2-3a943d8ef02e",
+      "from": [
+        -31.2388,
+        103.2504,
+        -5.7217
+      ],
+      "to": [
+        -25.8646,
+        106.8709,
+        -2.9005
+      ],
+      "origin": [
+        -28.5519,
+        105.0606,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            417,
+            668,
+            428,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            477,
+            668,
+            483,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            435,
+            668,
+            446,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            489,
+            668,
+            495,
+            675
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            369,
+            682,
+            380,
+            688
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            352,
+            682,
+            363,
+            688
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        56.7713
+      ]
+    },
+    {
+      "name": "great_horn_r_08",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "522edca5-0826-5967-a372-a699f87f6e05",
+      "from": [
+        -28.0167,
+        108.1159,
+        -5.4356
+      ],
+      "to": [
+        -22.6356,
+        110.3746,
+        -3.1867
+      ],
+      "origin": [
+        -25.3261,
+        109.2452,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            94,
+            694,
+            105,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            188,
+            694,
+            192,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            110,
+            694,
+            121,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            196,
+            694,
+            200,
+            699
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            838,
+            694,
+            849,
+            698
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            823,
+            694,
+            834,
+            698
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        47.9804
+      ]
+    },
+    {
+      "name": "jaw_guard",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "7e13438d-2111-542b-ab53-af33b4ef98bb",
+      "from": [
+        -6.5421,
+        76.1495,
+        -10.8532
+      ],
+      "to": [
+        6.542,
+        80.0747,
+        2.2309
+      ],
+      "origin": [
+        0,
+        78.1121,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            740,
+            651,
+            766,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            706,
+            651,
+            732,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            774,
+            651,
+            800,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            808,
+            651,
+            834,
+            659
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            978,
+            231,
+            1004,
+            257
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            936,
+            231,
+            962,
+            257
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      }
+    },
+    {
+      "name": "nose_guard",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "40b5b62e-c24d-5384-8618-b1c18fed628d",
+      "from": [
+        -0.8832,
+        76.4112,
+        -13.8625
+      ],
+      "to": [
+        0.8832,
+        89.4953,
+        -12.0307
+      ],
+      "origin": [
+        0,
+        82.9532,
+        -12.9467
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            360,
+            276,
+            364,
+            302
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            352,
+            276,
+            356,
+            302
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            368,
+            276,
+            372,
+            302
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            376,
+            276,
+            380,
+            302
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            893,
+            694,
+            897,
+            698
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            885,
+            694,
+            889,
+            698
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      }
+    },
+    {
+      "name": "muscular_armored_trunk_01",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "aae03f71-d3f8-53c9-ad76-171628576018",
+      "from": [
+        -5.9841,
+        47.0559,
+        -11.3513
+      ],
+      "to": [
+        5.9842,
+        59.7975,
+        2.729
+      ],
+      "origin": [
+        0,
+        53.4267,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            484,
+            276,
+            508,
+            301
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            396,
+            276,
+            424,
+            301
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            524,
+            276,
+            548,
+            301
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            440,
+            276,
+            468,
+            301
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            287,
+            231,
+            311,
+            259
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            247,
+            231,
+            271,
+            259
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_02",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "14df9272-f0f3-57a1-8216-ce61285ac697",
+      "from": [
+        2.2362,
+        50.9606,
+        -9.3801
+      ],
+      "to": [
+        14.2045,
+        55.8928,
+        0.7577
+      ],
+      "origin": [
+        8.2203,
+        53.4267,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            837,
+            605,
+            861,
+            615
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            973,
+            605,
+            993,
+            615
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            871,
+            605,
+            895,
+            615
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            10,
+            631,
+            30,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            909,
+            437,
+            933,
+            457
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            869,
+            437,
+            893,
+            457
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_03",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "0ea9b613-084d-58e9-98fe-98867008e4f2",
+      "from": [
+        -14.2045,
+        50.9606,
+        -9.3801
+      ],
+      "to": [
+        -2.2362,
+        55.8928,
+        0.7577
+      ],
+      "origin": [
+        -8.2203,
+        53.4267,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            905,
+            605,
+            929,
+            615
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            40,
+            631,
+            60,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            939,
+            605,
+            963,
+            615
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            70,
+            631,
+            90,
+            641
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            16,
+            475,
+            40,
+            495
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            949,
+            437,
+            973,
+            457
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_04",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "773130d0-ce88-5933-8b9a-5fa897e91956",
+      "from": [
+        -6.9983,
+        52.4654,
+        -12.5444
+      ],
+      "to": [
+        6.9983,
+        69.2165,
+        3.9222
+      ],
+      "origin": [
+        0,
+        60.8409,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            298,
+            181,
+            326,
+            215
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            16,
+            181,
+            49,
+            215
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            342,
+            181,
+            370,
+            215
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            65,
+            181,
+            98,
+            215
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            708,
+            181,
+            736,
+            214
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            664,
+            181,
+            692,
+            214
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_05",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "2377924a-a9eb-5582-b0eb-e9f4e6304862",
+      "from": [
+        3.8088,
+        57.5988,
+        -10.2392
+      ],
+      "to": [
+        17.8054,
+        64.083,
+        1.6167
+      ],
+      "origin": [
+        10.8071,
+        60.8409,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            839,
+            575,
+            867,
+            588
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            13,
+            605,
+            37,
+            618
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            880,
+            575,
+            908,
+            588
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            50,
+            605,
+            74,
+            618
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            694,
+            318,
+            722,
+            342
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            650,
+            318,
+            678,
+            342
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_06",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "b3463392-b4d9-5097-ba66-f593cad80383",
+      "from": [
+        -17.8054,
+        57.5988,
+        -10.2392
+      ],
+      "to": [
+        -3.8088,
+        64.083,
+        1.6167
+      ],
+      "origin": [
+        -10.8071,
+        60.8409,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            921,
+            575,
+            949,
+            588
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            87,
+            605,
+            111,
+            618
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            962,
+            575,
+            990,
+            588
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            124,
+            605,
+            148,
+            618
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            782,
+            318,
+            810,
+            342
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            738,
+            318,
+            766,
+            342
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_07",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "4c0bd96a-d1ad-5f0a-862a-447475e2705d",
+      "from": [
+        -7.1946,
+        58.7111,
+        -12.7753
+      ],
+      "to": [
+        7.1945,
+        77.7995,
+        4.153
+      ],
+      "origin": [
+        0,
+        68.2553,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            971,
+            64,
+            1000,
+            102
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            871,
+            64,
+            905,
+            102
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            16,
+            127,
+            45,
+            165
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "west": {
+          "uv": [
+            921,
+            64,
+            955,
+            102
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "up": {
+          "uv": [
+            253,
+            181,
+            282,
+            215
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "down": {
+          "uv": [
+            208,
+            181,
+            237,
+            215
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        }
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "name": "muscular_armored_trunk_08",
+      "box_uv": false,
+      "type": "cube",
+      "uuid": "7d180e90-d7b2-5076-8939-5411a30bcc10",
+      "from": [
+        5.1206,
+        64.5608,
+        -10.4053
+      ],
+      "to": [
+        19.5097,
+        71.9499,
+        1.7831
+      ],
+      "origin": [
+        12.3151,
+        68.2553,
+        -4.3111
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            837,
+            543,
+            866,
+            558
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "east": {
+          "uv": [
+            15,
+            575,
+            39,
+            590
+          ],
+          "texture": "f93f2ab3-ccb6-57b7-9fa0-c9b08941ceeb"
+        },
+        "south": {
+          "uv": [
+            881,
+            543,
