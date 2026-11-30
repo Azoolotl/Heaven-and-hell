@@ -90,6 +90,9 @@ jobs:
           python .github/scripts/patch_sovereign_balance.py project/heaven-hell-fabric
       - name: Apply trust, race-specific PvP karma, and Sovereign mobility update
         run: python .github/scripts/patch_requested_update_foundation.py project/heaven-hell-fabric
+      - name: Replace Sovereign weapons with the two-ability combat overhaul
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/SovereignWeaponService.java.gz.b64'); out=pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignWeaponService.java'); out.write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
       - name: Create patched source archive
         run: |
           cd project
