@@ -1,5 +1,5 @@
 name: Build Heaven & Hell — Sovereigns validation
-# Rebuild after the Minecraft 1.21.11 weapon API corrections
+# Rebuild after the Minecraft 1.21.11 weapon API corrections (template integrity repaired)
 
 on:
   push:
