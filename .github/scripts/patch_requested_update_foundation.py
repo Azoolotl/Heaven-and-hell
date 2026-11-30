@@ -192,8 +192,5 @@ edit("gameplay/SovereignBossService.java",
      "            double radius = 10.0;",
      "            double radius = 8.0;",
      "objective radius")
-edit("gameplay/SovereignBossService.java",
-     "            node.method_5814(x, boss.method_23318() + 0.5, z);",
-     "            node.method_5814(x, boss.method_23318() + 3.0, z);",
-     "objective vertical placement")
+
 print("Applied Heaven & Hell requested update foundation.")
