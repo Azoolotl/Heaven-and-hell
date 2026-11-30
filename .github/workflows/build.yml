@@ -25,11 +25,13 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.2.1'
+          gradle-version: '9.5.0'
       - name: Extract uploaded project archive
         run: |
           mkdir -p project
           unzip -q heaven-hell-fabric-v0.3.0-dev.zip -d project
+      - name: Upgrade Fabric Loom to GeckoLib-compatible version
+        run: python .github/scripts/patch_loom_geckolib_compat.py project/heaven-hell-fabric
       - name: Patch Minecraft 1.21.11 API compatibility and existing updates
         run: python .github/scripts/patch_minecraft_1_21_11.py project/heaven-hell-fabric
       - name: Patch Angel regeneration and race projectile abilities
