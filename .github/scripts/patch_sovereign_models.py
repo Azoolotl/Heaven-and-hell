@@ -217,16 +217,16 @@ repositories {
     }
 }
 """
-compile_dependency = 'implementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"'
 mod_dependency = 'modImplementation "software.bernie.geckolib:geckolib-fabric-1.21.11:5.4.6"'
 if "name = \"GeckoLib\"" not in gradle:
     gradle += chr(10) + repository_block
-if compile_dependency not in gradle:
-    gradle += chr(10) + "dependencies {" + chr(10) + "    " + compile_dependency + chr(10) + "}" + chr(10)
+# Loom must remap GeckoLib's intermediary Minecraft references into this
+# project's official Mojang mappings. A plain implementation dependency
+# would put the unremapped jar on compileClasspath and break renderer types.
 if mod_dependency not in gradle:
     gradle += chr(10) + "dependencies {" + chr(10) + "    " + mod_dependency + chr(10) + "}" + chr(10)
-if compile_dependency not in gradle or mod_dependency not in gradle:
-    raise SystemExit("Failed to inject both GeckoLib dependency configurations")
+if mod_dependency not in gradle:
+    raise SystemExit("Failed to inject GeckoLib modImplementation dependency")
 gradle_file.write_text(gradle, encoding="utf-8")
 print("GeckoLib wiring verified in build.gradle:")
 for number, line in enumerate(gradle.splitlines(), 1):
@@ -295,10 +295,10 @@ seraphiel_java = r'''package com.kuku.heavenhell.entities.mob;
 
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
-import software.bernie.geckolib.animation.AnimatableManager;
+import software.bernie.geckolib.animatable.manager.AnimatableManager;
 import software.bernie.geckolib.animation.AnimationController;
 import software.bernie.geckolib.animation.RawAnimation;
-import software.bernie.geckolib.animation.PlayState;
+import software.bernie.geckolib.animation.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
@@ -367,10 +367,10 @@ malachar_java = r'''package com.kuku.heavenhell.entities.mob;
 
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
-import software.bernie.geckolib.animation.AnimatableManager;
+import software.bernie.geckolib.animatable.manager.AnimatableManager;
 import software.bernie.geckolib.animation.AnimationController;
 import software.bernie.geckolib.animation.RawAnimation;
-import software.bernie.geckolib.animation.PlayState;
+import software.bernie.geckolib.animation.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
