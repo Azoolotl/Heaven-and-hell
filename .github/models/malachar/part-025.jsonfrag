@@ -1,0 +1,985 @@
+                    -18,
+                    0,
+                    -65
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -18,
+                    0,
+                    -105
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -5,
+                    0,
+                    -45
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "forearm_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -8,
+                    0,
+                    -18
+                  ]
+                },
+                {
+                  "time": 0.95,
+                  "value": [
+                    -12,
+                    0,
+                    -35
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -10,
+                    0,
+                    -25
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -5,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "upper_arm_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -12,
+                    0,
+                    35
+                  ]
+                },
+                {
+                  "time": 0.95,
+                  "value": [
+                    -18,
+                    0,
+                    65
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -18,
+                    0,
+                    105
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -5,
+                    0,
+                    45
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "forearm_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -8,
+                    0,
+                    18
+                  ]
+                },
+                {
+                  "time": 0.95,
+                  "value": [
+                    -12,
+                    0,
+                    35
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -10,
+                    0,
+                    25
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -5,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pauldron_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.95,
+                  "value": [
+                    -5,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -8,
+                    0,
+                    -22
+                  ]
+                },
+                {
+                  "time": 1.8,
+                  "value": [
+                    0,
+                    0,
+                    -8
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pauldron_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.95,
+                  "value": [
+                    -5,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -8,
+                    0,
+                    22
+                  ]
+                },
+                {
+                  "time": 1.8,
+                  "value": [
+                    0,
+                    0,
+                    8
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "cape_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    -4,
+                    0,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -18,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 1.85,
+                  "value": [
+                    -10,
+                    0,
+                    6
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "cape_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    -4,
+                    0,
+                    -4
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -18,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 1.85,
+                  "value": [
+                    -10,
+                    0,
+                    -6
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "horn_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -4,
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.8,
+                  "value": [
+                    -1,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "horn_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.35,
+                  "value": [
+                    -4,
+                    0,
+                    -3
+                  ]
+                },
+                {
+                  "time": 1.8,
+                  "value": [
+                    -1,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "time": 2.4,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "allow_static": false
+        },
+        {
+          "name": "sovereign_final_phase",
+          "length": 2.2,
+          "loop": "hold",
+          "tracks": [
+            {
+              "bone": "pelvis",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -5,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "torso",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -8,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -18,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -10,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -6,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "upper_arm_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -10,
+                    0,
+                    -25
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -15,
+                    0,
+                    -95
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -5,
+                    0,
+                    -85
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -5,
+                    0,
+                    -85
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "upper_arm_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -10,
+                    0,
+                    25
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -15,
+                    0,
+                    95
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -5,
+                    0,
+                    85
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -5,
+                    0,
+                    85
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "forearm_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -5,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -15,
+                    0,
+                    -30
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -8,
+                    0,
+                    -18
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -8,
+                    0,
+                    -18
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "forearm_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.45,
+                  "value": [
+                    -5,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -15,
+                    0,
+                    30
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -8,
+                    0,
+                    18
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -8,
+                    0,
+                    18
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pauldron_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -6,
+                    0,
+                    -18
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -2,
+                    0,
+                    -10
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -2,
+                    0,
+                    -10
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pauldron_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.1,
+                  "value": [
+                    -6,
+                    0,
+                    18
+                  ]
+                },
+                {
+                  "time": 1.7,
+                  "value": [
+                    -2,
+                    0,
+                    10
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -2,
+                    0,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "cape_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.8,
+                  "value": [
+                    -10,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    -24,
+                    0,
+                    20
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -18,
+                    0,
+                    14
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "cape_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.8,
+                  "value": [
+                    -10,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    -24,
+                    0,
+                    -20
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    -18,
+                    0,
+                    -14
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "head",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.8,
+                  "value": [
+                    -4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "allow_static": false
+        }
+      ],
+      "locomotion": {
+        "clip": "armored_walk",
+        "medium": "grounded",
+        "distance_per_cycle": 24.9512,
+        "contacts": [
+          {
+            "bone": "foot_r",
+            "start_time": 0,
+            "end_time": 0.65
+          },
+          {
+            "bone": "foot_l",
+            "start_time": 0.75,
+            "end_time": 1.4
+          }
+        ],
+        "contact_fit_error": 0.1046,
+        "source": "contact_solver"
+      },
+      "source": null,
+      "metadata": {
+        "coplanar_overlap_repairs": "5",
+        "geometry_source": "reference_image",
+        "geometry_model": "gpt-6.1-sol",
+        "geometry_reasoning_effort": "high",
+        "reference_sha256": "d1fdf2ddd1d55aa7de9666d1dcd5fbc38cdbb98e9ff3478f7856abf165304c98",
+        "texture_layout": "balanced_v1",
+        "texture_source": "whole_object_painter",
+        "animation_source": "agent",
+        "animation_motion_summary": "Primary travel is grounded, deliberate armored walking: separated boots alternate planted support while thigh/shin joints drive each step; pelvis and torso counterbalance, arms oppose the stride, and cape/tabard trail rather than march independently.\nIdle (3 s loop): restrained chest breathing, slight shoulder/horn settling and split-cape drift preserve a looming, watchful stance. Rotation/position cannot animate the lava glow or blink the fixed eyes.\nWalk (1.5 s loop): measured, weighty alternating steps with contacts on both boots; no body translation track—the runtime supplies travel. Intended stride is about 1.75 blocks per cycle.\nPrimary attack, `infernal_hammer_strike` (1.8 s): right arm cocks overhead from 0.35–0.85 s, drives a heavy forward-down fist strike at 1.0 s, then recoils to guard and returns to rest by 1.8 s. The fist stands in for a weapon; no weapon is present on the rig.\n`infernal_eruption` (2.4 s): braces and draws both arms back, then thrusts them up and outward with a chest arch at 1.35 s before controlled recovery to rest; a pose only, with no particles or ground effect.\n`sovereign_final_phase` (2.2 s hold): torso rises into a broad, arms-spread menace while the cape flares behind and settles into the final held stance. This is a dramatic phase pose, not a texture/glow change.",
+        "animation_visual_review": "approved"
+      }
+    },
+    "runtime": {
+      "schema_version": 1,
+      "animations": {
+        "idle": "sovereign_idle",
+        "locomotion": "armored_walk",
+        "look": null,
+        "primary_attack": "infernal_hammer_strike",
+        "actions": {
+          "infernal_eruption": "infernal_eruption",
+          "final_phase": "sovereign_final_phase"
+        }
+      },
+      "action_windows": {}
+    },
+    "source": {
+      "kind": "generated",
+      "metadata": {},
+      "warnings": []
+    }
+  }
+}

@@ -1,0 +1,638 @@
+              ]
+            }
+          ],
+          "allow_static": false
+        },
+        {
+          "name": "last_solar_phase",
+          "length": 2,
+          "loop": "hold",
+          "tracks": [
+            {
+              "bone": "torso",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "value": [
+                    -4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.2,
+                  "value": [
+                    4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "arm_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    -18,
+                    0,
+                    -32
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    -12,
+                    0,
+                    -40
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    -12,
+                    0,
+                    -40
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "arm_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    -18,
+                    0,
+                    32
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    -12,
+                    0,
+                    40
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    -12,
+                    0,
+                    40
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_upper_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    0,
+                    0,
+                    -16
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    0,
+                    0,
+                    -38
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    -38
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_upper_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    0,
+                    0,
+                    16
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    0,
+                    0,
+                    38
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    38
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_middle_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    0,
+                    0,
+                    -14
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    0,
+                    0,
+                    -32
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    -32
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_middle_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    0,
+                    0,
+                    14
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    0,
+                    0,
+                    32
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    32
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_middle_tip_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    0,
+                    0,
+                    -5
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    0,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    -12
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_middle_tip_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    0,
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    0,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    12
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_lower_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    0,
+                    0,
+                    8
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    0,
+                    0,
+                    26
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    26
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_lower_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.7,
+                  "value": [
+                    0,
+                    0,
+                    -8
+                  ]
+                },
+                {
+                  "time": 1.3,
+                  "value": [
+                    0,
+                    0,
+                    -26
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    -26
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_lower_tip_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    0,
+                    0,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    0,
+                    0,
+                    10
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_lower_tip_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    0,
+                    0,
+                    -4
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    0,
+                    0,
+                    -10
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    -10
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_upper_tip_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    0,
+                    0,
+                    -5
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    0,
+                    0,
+                    -12
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    -12
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "wing_upper_tip_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": [
+                    0,
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    0,
+                    0,
+                    12
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": [
+                    0,
+                    0,
+                    12
+                  ]
+                }
+              ]
+            }
+          ],
+          "allow_static": false
+        }
+      ],
+      "locomotion": {
+        "clip": "measured_walk",
+        "medium": "grounded",
+        "distance_per_cycle": 24.0391,
+        "contacts": [
+          {
+            "bone": "foot_l",
+            "start_time": 0,
+            "end_time": 0.7
+          },
+          {
+            "bone": "foot_r",
+            "start_time": 0.7,
+            "end_time": 1.4
+          }
+        ],
+        "contact_fit_error": 0.045,
+        "source": "contact_solver"
+      },
+      "source": null,
+      "metadata": {
+        "coplanar_overlap_repairs": "3",
+        "geometry_source": "reference_image",
+        "geometry_model": "gpt-6.1-sol",
+        "geometry_reasoning_effort": "high",
+        "reference_sha256": "0d0657926584b68926f6fa514b931e4e1f2df484f60eb7e9414bb2e37b6666f3",
+        "texture_layout": "balanced_v1",
+        "texture_source": "whole_object_painter",
+        "animation_source": "agent",
+        "animation_motion_summary": "Seraphiel is a grounded, imposing armored boss: the requested walk is primary travel. Alternating greaved feet propel; pelvis and torso counterbalance while six wings stay broadly fanned and settle subtly rather than serving as flight propulsion.\nIdle: a restrained torso breath and slow staggered wing-feather settling preserve the regal stance; halo gently floats. The fixed rig cannot animate eye glow, runes, particles, or feather texture.\nWalk (1.4 s cycle): deliberate alternating steps with planted-foot intervals, restrained arm counter-swing, and small trailing tabard response; contacts define stride and travel is grounded.\nAttack (1.45 s): right-arm punch winds back through 0.35 s, drives forward to impact at 0.75 s, then recovers to rest by 1.45 s; the other arm and torso brace, wings counterbalance.\nWing-spread ability (3.0 s): wings draw in during 0.45–0.9 s, flare powerfully to full elevation at 1.55 s, then return by 3.0 s; no added light or particles.\nFinal phase (hold, 2.0 s): a distinct victorious divine stance opens both arms and all six wings into a high, sustained fan; halo tilts slightly. This is a pose, not a new effect.",
+        "animation_visual_review": "approved"
+      }
+    },
+    "runtime": {
+      "schema_version": 1,
+      "animations": {
+        "idle": "regal_idle",
+        "locomotion": "measured_walk",
+        "look": null,
+        "primary_attack": "solar_punch",
+        "actions": {
+          "wing_spread": "wing_surge",
+          "final_phase": "last_solar_phase"
+        }
+      },
+      "action_windows": {}
+    },
+    "source": {
+      "kind": "generated",
+      "metadata": {},
+      "warnings": []
+    }
+  }
+}

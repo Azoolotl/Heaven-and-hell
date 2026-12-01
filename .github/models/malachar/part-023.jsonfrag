@@ -1,0 +1,1000 @@
+                    ],
+                    "size": [
+                      6.1822,
+                      8.8318,
+                      1.0467
+                    ],
+                    "pivot": [
+                      0,
+                      13.5748,
+                      -11.6382
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "material": "tabard",
+                    "visible": true,
+                    "features": [],
+                    "face_textures": {
+                      "down": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAACCAYAAABsfz2XAAAAUElEQVR4nAXBuRGAMAxFwSdbnuFohIT26JacjIDIHn2LXbvOI/dtoZVGjY4ice+EOjlXZk5IJ6wwNPH7edm9UYFaDMnIFDKI+KAZCGTJkPgBSCkmeCNtK+sAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "up": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAACCAYAAABsfz2XAAAAWklEQVR4nAXBSwqDQBBAwdctk1HRRYiIdxBv4f1Bsgl4B5dZJP2xSvbnkkMjTG2lVUVLMM7G3yuf84sgiBrr9uJ9XGgJ8J8R7ngkboaiRDiNCmRCCqU+6LvCDbSHH4EppQuHAAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "north": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAASCAYAAABvqT8MAAABuUlEQVR4nD2RO25UURAF63TfOzO2IUBGyHtA7IJtsGhEgkRKiiVLHvt9+kPwDMFJOujuqqOvHx76nYuPlzMXM2wW7z8Fe575+esFIWTB5y/3/Pj+iM2C3ILKJKvJCAyjKnETdEOLeT5xezPRt4f7vp2Tu5vJsuyYBs6J65ZEwDBjuDiPCVaMacbZhCKYLgD8eAQHKJCEARGNrd2YQN2If4HuBhqA03DMDJmw30vxJxKZ4YJhzd4bexd7Fe4wHTIDN8NoZ12L1yiyGuPgzGq6CutCNNMdGkzeFHBdkyULGwekjP9BYowBgtENhVi2ohDnrbjME90reiPaM4lOoothMrY9ufggluSaRVwCqTm5YYI1d9bX5biOCyQiiymO4XQuDZ7AW3c2DExYVJFmPO3BUkVUAWK6I4nsIrvJagphkihgzWKpYo3EzDDTER1lIrFlYufTICIoDpXXdWfLRgPGFD6EKBJ43FeMbcfcOWxBvlmRRFZBgZvzksFrJvZPdkuURCHWLBIdi4A1kzWTAEZ1AdBd7AVzOI/Pz2B32F5kw/Oy0D5IYAC8Pi0HmB1WKIgsKpo9kpZTb8b+AqZLGrUNWN5nAAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "south": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAASCAYAAABvqT8MAAABZUlEQVR4nFWSQW4YMQwDh5Q3aQ59Tf//qAJFkWRXYg92AhS+GDqQFEf69fKW1ypKgoAw18vi83mQIDNE8OfzBsBlUzYKkDAZrutiVdHTIAHCEiWxfq4LAVPwcT+ozMvbK7ou3n9/MDNMQrmQYNEhwCjoqPU0QgiT8xQhYGFIQDJykMDAM81ykQyZgEQkll1HDejGLj4/bu6nWYhai4vi/W4+HZywG+KoC+6nmR4kYRklQMgER2AJANkETkZAIIm1FiVvwWeaJGcPkYAR2YMtxJ4pwo3oDYSeAUEItr9hWt4cMIsqqoTyzQhJFNqkd6lsq+CeYBcAZR9FYWAyyPDMQzIn2rH3l6LALlw6K3whhLJYb9diprFFsf85CZB2a9ruy8LLZnJynqbuvgmiE3qGfTwcLhma/3sfoAnNEGYXgkBs0gkMQQol0YS/fWMVP65Xriomsxl1Qp9I2ZjpwABXFUmOz77of/C90d/aF1ijAAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "west": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAa0lEQVR4nAXBMQ7CUAxEwbfrn68kSEiIgjb3vxklFRKJbWZ0bHtPmTEtFmDcI1AWNoIqxmJTNt6nGV04uqEajxgoAksCG6NE+cMheNwmdgSfq3DbvM/E34T19cQpsawbLhoQzgbUeNicV/IHPAYh25yW64gAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "east": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAa0lEQVR4nAXBMQoCQRAAwZ6e1UMQBEMjM///MhNR9HZ2rIrH+dJz/zEyYCjjZHDeNrRhRODBYMvEk8GgMWZxTDGFwxBzNb0Wupqg8VXFrMLnd2fuhRXSDZYQDa4GaCQgG/ysSRp4v115u/gDrdcqtlW2nbYAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      }
+                    },
+                    "hidden_faces": []
+                  },
+                  {
+                    "name": "pointed_front_standard_02_01",
+                    "origin": [
+                      -4.7319,
+                      17.9906,
+                      -12.1616
+                    ],
+                    "size": [
+                      9.4637,
+                      8.8318,
+                      1.0467
+                    ],
+                    "pivot": [
+                      0,
+                      22.4065,
+                      -11.6382
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "material": "tabard",
+                    "visible": true,
+                    "features": [],
+                    "face_textures": {
+                      "down": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAACCAYAAAC62ufyAAAAhUlEQVR4nAXBuw4BURCA4X9mjUUoNpKNRKsTicYbeHodGolLQWVjXQoi9pwzvk+WxcjHpdF3Q76glhiUgSbm7PYfBEE0MJ0N2a7vBFdaKPNFgYpxOb3Y1FcmnSFqCVbnG8fqQUxODAFFSSmSqYA7uGB5m17XMBXMMiRTXJ1D/aR6N/xS4g+yuTOiJR9GLgAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "up": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAACCAYAAAC62ufyAAAAf0lEQVR4nCXLMQrCQBBA0T+zTjYRUwRFvIMINt7A+4PYCJYiYpNKFOLujIWvf3IcNrFIwqrNtKqoOf268K2Zy/WNIIgWtrsl59NICWWGsj8MqBj324vH80Of/5c6FbxWqge1FBTFvZJUIAJCsNww7wxTwSwhSQkNmi4hHkzu/ACdRC68GoUzNQAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "north": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAASCAYAAAC5DOVpAAAC80lEQVR4nJ2Uu25kVRRE197n3NuvaduA5QAjNCRIvCQS/omAr+J3JkKToCGYAGHJHmyP3e77OvtB0AEBGVLFJVWtUskv33yVXcDtofFp7dEu2F8ZzVf8/seAIIga3/3wGW9/e8BSqSg//vQJKh0/f/mRX9/MvHkQdDBntsQi8UjcDEWJcIoKZEIK3apnu+noVOi6ghQlNRmPxjQ1MpL6/vGZnVbcKhcl6DpBVTBPOImuCl0v7M462tIgE6mKBLRlTcsFEnTXd/SdIpq4B+BohXkJEABQVUoVahFElLIVdvsNLqAKIoKKoK+v91xfvaLrK1mUulYyk4v9GkROhiqkCKu+Ukm2qty9f+B8vyc8yRQEQUtnrPpARfBMVn0FEYbJiExAyIDD08zT/YiKcnia2e923N8OuDQCpddK1aqICEWTYQ6mBsvBcasoipP068o8GWECBJHBzZ+PSN/hl8IUgqMogLlDggnUvtCvKrtN+bevrrI/30I9dVNLoW5WuAgfl+DYAotEpYAoqAo4/HVnEMnNzYxkEs14/DByd3ukmWEk1693RBjrnXIMYXInFWpfFDY91BEPZ5wUbwqpSDoCZAbbbeHvKlQV6ka4/XCEZ+VtFiyhSlAtg+FlZGlO1cKqL/hs7NeVeXJOCODsvKdUYR6cjw8Tn397iS3Ou3cfKHQnmsfjyDjOhAfmwTQbL5NyGBpBMochIlAUJ5jdsSz0m45mTlCpIiigNjbWtbLtOlo4nsJxBA/oilBKoZEM40TpIRLuHyce7p8pvdJLRREkElVVpAWbAp5J8+AwGZMntVaMxCSZFkOrMJnxclwoRbG5UVVPZgIaHihJEaGFYWGnKB64Oy2CSGEYG8NxoRZl8WR4blQBFTkNWwRdJkMQMk54D9YYzDiaEaoM4YxmJMrd48JiyejONAStBRmJqBCR1Co98+gIwvcX5//5s8t+jahxtVlxKysM5WzT8/UXr1DpuJcnlmYEiUY7RVTkf/1ZSwgSAf4B1TfZ++tY2OUAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "south": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAASCAYAAAC5DOVpAAACYUlEQVR4nE2UwY4cRRBEX2RVz6wXe70gsAAJDubCh/D/X4AQF2xhGVu2l/HsdGUGh+oe01JdqqqjIiIjU799/b2fNvHtzZHfP3zgr4dPGLg/3CCDJEAgAyIFb8//ctcXfr6758cXz3j992eeHYNYCvIyqEyyCmEAbNMUYAhMIOwiJjQAh96pB1CZSxUhiRbteiMQN9HAhV20/U9BCITp0TnX4M93bxm5TuJAjEqWCLIACf1/8QUIjBTbGQyLUw4S89PLO7QEYcSwKSCr2DTuMJQ9pXliyqYjsLGhsnjzx0de/vqCGBQpcaniMnIzHIQYZUKBCLqEK6lKuiCYy1XQOs0iqorTGJQC7dolamdn0yJAgTem+4PeyqUwp/MjcYxOV9CiUZvc/bNrk1rzzNAiiN0CjIEnXx14POVkhgsZEhNX84MWgWUkiAiEUEyokkjAgu9+6Lx59UAsrQHweV0pT4lNQcMcWqcTBIJKjq0RKQ59AUy6oMy7f86MUcRprDPZVdjT+KxCmiFl909BeZZ11PTNgIGP7x8pmVhtak893iRuFZWmK2IWJ3aApKtdczdS3D+/JZpgVLF69p5tWnwJLoDLVJmsItRoEsFkbBfnFYpBXKo45yA2hnt+mnSVvTNsgiIRopyg6Zsj+HQa9P1ibVXT3oO6NtM2NLZ8eW6ERNvsaN08rkVcnKyehsvQFHijv8N5A6ryZFy5Kbi6y/vTmf7NzS1Pm1hH8qQvLAENcG0Nvnk4kz63lt6ITI6afdUSfnl+S18KMgdqDbuomkradUKICJEUpInWIActdl6+zrP/AHI/b4MZW57TAAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "west": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAbUlEQVR4nAXBoRUCQRBEwd+9cwjeGQwgCIIgyD8LDA4Bgrc7TZUep2v2IWprWGtSkhgaePZis/G8iJng7rAkjMX5fsSf72Joo56vN3uBbnUIGJNmCKpsaginGwLeqmiEk4CgBEiifgQlGJuy+QM9eyYOlUvcvAAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "east": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAaUlEQVR4nAXBwQkCQRBFwff+zN724s0QDMT8ETMQDGFFhJ1uq7xfrr0PmVvBWidTZTjIWYstIY1w28lJ8Xi+ma/6cvyKfBYQyZhBmplIA9HQDRkjqESku4nAMEQhQqxFVZEsqF4kymb4A+HvJjWeL7hWAAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      }
+                    },
+                    "hidden_faces": []
+                  },
+                  {
+                    "name": "pointed_front_standard_03_01",
+                    "origin": [
+                      -4.9326,
+                      26.8224,
+                      -12.1616
+                    ],
+                    "size": [
+                      9.8652,
+                      8.8318,
+                      1.0467
+                    ],
+                    "pivot": [
+                      0,
+                      31.2383,
+                      -11.6382
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "material": "tabard",
+                    "visible": true,
+                    "features": [],
+                    "face_textures": {
+                      "down": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAACCAYAAABYBvyLAAAAgklEQVR4nAXBMQrCQBBA0T+zjpuIKYIi3kEEG2/g/UFsBEsRsbFRIiS7M74np34byySsm0yjiprTbQpTzVxvA4IgWtjtV1zOb0ooM5TDsUfFeNy/PF8/uqx8hgk1hzoWvFaqB7UUFMW9klQgAkKwPGfRGqaCWUKSEhrM24R4MLoTCH+hXDKgAzBRUgAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "up": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAACCAYAAABYBvyLAAAAgklEQVR4nAXBMQrCQBBA0T+zjpuIKYIi3kEEG2/g/UFsBEsRsbFRIiS7M74np34byySsm0yjiprTbQpTzVxvA4IgWtjtV1zOb0ooM5TDsUfFeNy/PF8/uqx8hgk1hzoWvFaqB7UUFMW9klQgAkKwPGfRGqaCWUKSEhrM24R4MLoTCH+hXDKgAzBRUgAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "north": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAASCAYAAABb0P4QAAADFklEQVR4nJ2UvY8cVRDEf9XvvZn9uL2zjeUAG+EIJAwICZHwFxDwXxMQ8xEgEVjC8oHPujuf93Z2Zue9boJBIiBD6qzVpaouVem7j57GMyv8td/z/OwCK87uSWVuPb/9PiCErPLiiw/45acbahgZ46tvHmIqvH51z/31kXWXGE1YlxJ9KaRkNA9arRiGeyOZIAJClL5jsy4UE6UklIywoFsnIolTNFxg0ChmJDNaOKkIM1FbwDLkLEontueFbAYRKBtmcHZRwAP3oLpj4cFyBq050LAM08lBAGBmpCxyEpKRNmK7W9MEF4/WmAxTpkZgSULJkIlIRl4ZEcGD3QqkBdRESPRdJhNszLh6ecPFbsevP15iMpIlQiyAyUS2RIug7zJIDGPFIwARDvu7ibvrIyZjfzex2265fjOQLFMEicAJMgFGIIlhdsYZTvtGqxnDaATdKjONFa8CHA/n8tUt6grHYebBpsMBCAyBCWSiCnKX6PrMdp3+/V/J7C42kIVJ5JTI654mIRNFYBJBYIEWSyRo8PqqggeXlxOKwOfK7dsjV28OzLVSCZ4+3+JeWW2Ns0eZjVcMhwCrWhwG0dw5jkGbBWEoYjE6nM0m4VlYEXktbu8G3v65pzvv+P7jnnOdMAuy/8NQgmyJvku0qbJbZaaxLTvg/KIjZTENjXc3Ix9+9ph6avQro+zvUQJrwgJoLMJrc8apcj8a+2HGCSavSIJkNJypNWokunVhro1hPzHPjdkDk7BQLPECZm+0EIcjNIeSREqJmWA4jqQOPOD6duTm+j2pM4bxRNeLMEcGOcKJcCygRUBz9mOQBNsuU08TLhhPFctirJWYgpSMOs0Mh5mbPuHJwMGSAnyRPHulel1kNae1xuyOhxiOM8PhRE7GqQXD+5kseP3HgXeHESQCYZ0JAwgRBvs6M9TKoVbcjMEbx1oJjKvbE6caHFtjHJx5dm6GysNNoWiJZy454dHAg88f/LcPH3crZJUn65436qkY5+uOT56dYSp8+6nx9ZfBzz/seXnI2Dw7EYEH/7sP6/FEsqVU/gbffdJ8M/zg9AAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "south": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAASCAYAAABb0P4QAAACsUlEQVR4nHWUz24cRRDGf1/1zO7asbOJBREgcQkceAsuHHlpTnmBSIgLQkEOxBAsx/bs7kxXFYfutc2BkfowM63u72/ph5df5FkRn23WbMywMfjp3Z/c1IVIeDGMFDMAkLiZD0jGy3HNj99/y+Xvd/zxYcf52ridFmwM8LkS7ngkXiuSGGRAgsTxESCJIPFM0pLVSUGRzBEkYpBEUQGBZzCO4u95h2MYIDV0CWS2A2dfuHcwg7PtCDpeBlbDGc3wAPcAHO+IDKFsh0UmkiCFEEsELthenPD16+dobBdbImomAWQxho0xICSxsvJAf7SCIQYzTAaI7fk5b9+85+rXT7z+7lXbWwlchTkCM7FeDRSJgnFSCmTTxjvdIhACko8fJooNUJKSQiQWEUy1EjKmGuyXQNlUU9ctAQ8nItoLSZJc/3XLblqQJdP+QKawtQ0MMooVqmBYFUxNPzIpZkjqi26AMIRLyMTJsxWHyckjQrKjcri8qs2Ap1FprnSqjwg3z4yzi4HPvxy4en9HZmJjKQDslgWPQFV4dzgy8QgyA+vmVA+QCOC3n69YPV/xz8c9tQaRgU11AYRHMFhhWmasUwka5dW4YigFOzamY5/D2b5a8+n6QChBYEsm0ZSmenDwR+EjE5kh0TQOR9aMav9huj1QXbzYnlI9sSKoESyZLOFIRtceENUr1YO5LmSvYgMgkJj2M/sFgopLDHMEToDBQAtvSxRkz2BkINNjY4DoDKb7hTTjdqqgxCSRgoNXlqhENAcFvR20bwkmYT3Aymbc5bt7ypAcliAIbE5nyWAhyCeaG2K0QmR2hVtTxtJyCSATX61PAXE97dlVZ7jYnPJ0Hv5yc/cQEesz8Ji7zIa6yAg5QymAKAHfbE//Zx5GfXDZzFqvVbqyauHtLYpIpP/Ow38BjXil/lFI0bcAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "west": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAaklEQVR4nFXOMQ7CUAxEwbf7HQERDTRwoNy/4iI0CCXfNjVzgtF2e/Z1iFgKMichiaGBX983i41DYnbjE5AS7mo+c+IhEzLmALpwdgLgx2UFhI9uisZDMKuIvYqksCRaEHsnBuJ+Xvn7/AD2VS2ZLB+PVgAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "east": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAcElEQVR4nFXOuw3CUBBFwbMfY2SRmIguaIL+K0EgEkvYb+8SMxWMPdZbX8LISVA1SDMjLMih4rkG3hjzKfGBiHRSEl3CZ0/UjUvi/dnwKYLX98C3cXDvBT+6EY2HwZDIXaIQbma0Qe5dOJDX88Lf5wc5MDeo2qhhswAAAABJRU5ErkJggg==",
+                        "flip_x": false,
+                        "flip_y": false
+                      }
+                    },
+                    "hidden_faces": []
+                  },
+                  {
+                    "name": "pointed_front_standard_04_01",
+                    "origin": [
+                      -5.1333,
+                      35.6542,
+                      -12.1616
+                    ],
+                    "size": [
+                      10.2666,
+                      8.8318,
+                      1.0467
+                    ],
+                    "pivot": [
+                      0,
+                      40.0701,
+                      -11.6382
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "material": "tabard",
+                    "visible": true,
+                    "features": [],
+                    "face_textures": {
+                      "down": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAACCAYAAAC3xJe1AAAAiUlEQVR4nAXBPQrCQBCA0W9m3Wwipgj+4B1EsFDwAN4fxEawFBEbGyVCsjvje3Lq1j4LwqJO1KpoNNpVZiyJ661HEEQzm+2cy/lNdmWCsjt0qEQe9y/P1482KZ9+ZH9cotGgDBkrhWJOyRlFMSsEFXAHF2KqmDaRqEKMAQmKq1M1ATFnMMMRRIQ/9j8zJBxH2MkAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "up": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAACCAYAAAC3xJe1AAAAiUlEQVR4nAXBPQrCQBCA0W9m3Wwipgj+4B1EsFDwAN4fxEawFBEbGyVCsjvje3Lq1j4LwqJO1KpoNNpVZiyJ661HEEQzm+2cy/lNdmWCsjt0qEQe9y/P1482KZ9+ZH9cotGgDBkrhWJOyRlFMSsEFXAHF2KqmDaRqEKMAQmKq1M1ATFnMMMRRIQ/9j8zJBxH2MkAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "north": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAASCAYAAAC0EpUuAAADsUlEQVR4nJWUzW6VVRhG1/vu/f2c0/a0tVCxFIESJVGMBDUxOHbmBXg73phTjAMT/K1YSag0pZRzSs93vv+99+ugiXMv4EmeNVhLvvv2kb04eUNMsLFecnB3j/nTI8ZYcPhXgyCIBj7+ZIdfni4IpniUh19so5Jx694u6j1Pj455+aairTu0qXtWVYdFI0Wj7yKKklLEqYAZmJAVOdNJRqZCljnEKaZGU3e0Tbja1j0kw5demJYZ54salwkikc0Hd3n9/BWff3OLO7N15j/8gX9yyNc3d3idVvzWtbz/6ZcsL5YMl0tW9UDf9eRlRtf0qPMOUYep4lUJY0C8UpY5i6qmLYSN+3vYwQ6H84qfx0B7+wZ+q8BPlbWtktVyxXLZUFUtTT/ifz8649WiJZmwu7vD2rSgWbXEIWC58uz4lJtbG7z7+AP+efKcLiVuPLzH5fmSftkz9ANjUrz3NKsVyYH/9cUlXRPInVI3gdmWI2rAF8KkyLiYV8CIe2+bza8OKIMwJqVeVlfI3iimijY5UZS2H5GDycRKg1yEQGKIxp39TT57tE+WKcVaydnpgmnm2Xt/m74JhME4P33LtCxQYFUHvv/xCMlKxpDwXoTcwBs4HIpRXXScnSyZba2zOr2gqlummWOIjmjG5bxjWmZsTyY01cDhsxO8OQpRUq7Ig401m6FoMq5PtphMhNt7wsuXkbqFEBKmwq176yxOa4jKjf2SYTD8Wka1aHnnWslPf87JvCNZxK/nGTMccYzElGg7JY4KpohFBDBLTKeON17wKviJcHZew1KZXZ+ymHeU6iicBzxeEdRAncOro8gdsQ9slJ6+ixggwGwzx3mhbyJvFx17H10jDJGiVP4+rnAJHEI0Qw1wKqgoISa6PrDqlKoZSRh9CogIOCWS6GMkmCOfZIwh0lQ9IQpewYugCIoIYlc6jikSTahbiAkyJzjnGDGatsPlkAzmFx2L+RKXK0030I2gJoiBAj6ZIChOjMEMYqLqDCewlnvC0JMEuiGgXuhCwHrDOSX0I009Yqo4TTgnxJhQFJxTRIQxBUIKV4gxEWNkTIlkQtOONPWAd8oQjWY54gVOjmucN4SrlyqKmoGooqqYQhVGmhCoQyCp0qRIGwKG8vpiYAhGGyNdkxjHxKIJgKCWkGQIhveqFAqG8GBrE80SG7vhv55ey0tEA7uTgjMpCCizSc6H++uoZDy+r5yetUwKR5E5Yoho4ZVpmZM5JSYjhvC/eppPHJIMdQ7nPaLKvy+WHGYNrW81AAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "south": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAASCAYAAAC0EpUuAAADYElEQVR4nHXUzWtdZRDH8e/M8zzn3JfcpI1NqW8odaEoBRcK4k7wb3btTjcqogtFtNCSlKQmMbm5556XZ2ZcnKIbhVkODDPM7yNf3n8UB0l4sGhZqKLF2TysTNbyy28dgiBa+ejJa/z04xU1lIzy8af3USmcPr/jxfmeTatsu4lPPjtBi4ONFTfDPLBaURR3I6lABIRQ2obVslBUKCUhSQkNmmVCPBjdCQQRQUWEpAkELJxUBFWhWsBc5CyURlgfFrIqRCBZUYWDowICAohAajJa3SiqmIOZA4ZmGEafOwFVJWUhJ0FESSthvVliAkfHS95+fIgUBcDc0UCoETgQSckLJSK4t1nMowVQIURom0wmWKly8fSKo82Gn7854+KPWx5/8BARoTQZrTgmwuiORdA2GUTo+opHAEI4bG8Gbi73qCjbm4HNes3leUfSDCmTQhACBLK709VKW1q66vQTjFvDakZRjKBZZIa+4lUAx8M5e36NNIV9NyE50fUDEQIO2momi5I0UQVyk2jazHqZ/r1nyWyOVpAFFSGnRF62mAiiwnLdMHRGEHg46u4QjgRgcHpRwYOzswGJwKfK9cs9F+c7plqpBG++u8a9slgrB8eZk9czF2d3RATmTi4pEeHspwmPYN8rNimE8kM70Ry2qMDT6wHP0FtH9+slXxzfg1vl8GTF1WVPrfNZzCq5qxPLlDF3Ssq0TcKGymaRSeOrlTwoWUEhHHLKvPHhA+potAvl92dbXOZfz0XRKQInAKjm9EPlrp8jFx6kJDSNQlSSOqrQNoVmWZiq0W0Hqgn3jlZUC+pg5CRQ3VFVJAy0sNuDO3R3d7QsSeFIVFwEHypTCFeXtzRNYXfT009wQMVEuNkN6OhOb5XRKxbBZM62r3x3/RLb7dme/cnh7Y53hom3HGzXc3V7x9ffPqMOE91uIlTZdhUkOD39iywiBMFglZAgmA1JOmebgN6D0WE0Q2Y2ZhMETp/tOFisGSbHcfYd5DEMnZNI0cS2TjQiJJSEA8JucFpNWK0USRQxwoNpcq66ysFCuO56BGMthXy8WPFfnn71/Z4wo9GEpMR2DDQJS8msMRaaeLQ55PP3lRfne947Ws2ePjkhFwezipeMIcQrTxH+2WCmTogAd6dBaVL+X0//Bjw8+3JNJEMaAAAAAElFTkSuQmCC",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "west": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAZUlEQVR4nFXOsRHCUAxEwXcnefAwJBBREP2X48DWl4gISDdafZ7veYTIrWGtIiURCly92Gw8iJrBRbMk3N0cVeTNiX/CNN4iAPBRFyB8zdAMDkF1k2c3i8aSGEGeszCQr/3O3+cL+d8ymNtQ8CYAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      },
+                      "east": {
+                        "data_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAASCAYAAABxYA+/AAAAZUlEQVR4nFXOsRHCUAxEwXcnefAwJBBREP2X48DWl4gISDdafZ7veYTIrWGtIiURCly92Gw8iJrBRbMk3N0cVeTNiX/CNN4iAPBRFyB8zdAMDkF1k2c3i8aSGEGeszCQr/3O3+cL+d8ymNtQ8CYAAAAASUVORK5CYII=",
+                        "flip_x": false,
+                        "flip_y": false
+                      }
+                    },
+                    "hidden_faces": []
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "collision": {
+        "width": 37.4073,
+        "height": 94.4,
+        "eye_height": 86.4
+      },
+      "identity_features": [
+        "Massive adult humanoid infernal sovereign: towering armored body, broad shoulders, two arms, two separated armored legs and planted boots.",
+        "Obsidian-black jagged plate armor over dark crimson demonic musculature, with weathered dark-bronze borders. Ignore the reference background and scenery.",
+        "Two huge outward-sweeping inward-hooked dark horns with painted molten-orange fissures, integrated with a three-spired bronze demonic crown and central glowing red hellstone.",
+        "Clearly exposed narrow crimson burning eyes underneath angled brows; sinister closed helmet with cheek plates and a long bronze nasal guard, no human skin or mouth.",
+        "Monumental spiked pauldrons, heavy rune-inscribed bracers, bronze belt seal, layered hip tassets, greaves and wide heavy armored fists.",
+        "Bright branching volcanic-red and molten-orange cracks across chest, shoulders, limbs and horns; ancient infernal runes on armor and hanging front standard.",
+        "Long split dark-crimson cape drapes from the upper back into two tattered flared panels; pointed front tabard hangs between separated legs.",
+        "Full three-dimensional back armor and bulky shoulder shells, with room for elbow, knee, horn, shoulder and cape articulation."
+      ],
+      "uncertainties": [
+        "Rear view inferred: split crimson cape, bronze back yoke and rear armor continue the reference materials.",
+        "No weapon is shown; articulated arms and fists support heavy weapon-style attack motions without adding an unrequested weapon."
+      ],
+      "front_axis": "-z",
+      "animations": [
+        {
+          "name": "sovereign_idle",
+          "length": 3,
+          "loop": "loop",
+          "tracks": [
+            {
+              "bone": "torso",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.75,
+                  "value": [
+                    1.8,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.25,
+                  "value": [
+                    -1.4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "head",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.2,
+                  "value": [
+                    -1,
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.2,
+                  "value": [
+                    0,
+                    -1,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pauldron_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.75,
+                  "value": [
+                    1.5,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.25,
+                  "value": [
+                    -1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pauldron_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.75,
+                  "value": [
+                    -1.2,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 2.25,
+                  "value": [
+                    1.5,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "horn_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    0.8,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "horn_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    -0.8,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "cape_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.8,
+                  "value": [
+                    -2,
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "time": 1.6,
+                  "value": [
+                    1,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "cape_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.8,
+                  "value": [
+                    -1,
+                    0,
+                    -2
+                  ]
+                },
+                {
+                  "time": 1.6,
+                  "value": [
+                    2,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "allow_static": false
+        },
+        {
+          "name": "armored_walk",
+          "length": 1.5,
+          "loop": "loop",
+          "tracks": [
+            {
+              "bone": "pelvis",
+              "channel": "position",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.375,
+                  "value": [
+                    0,
+                    -1.4,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.75,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.125,
+                  "value": [
+                    0,
+                    -1.4,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "pelvis",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.375,
+                  "value": [
+                    0,
+                    1.5,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.75,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.125,
+                  "value": [
+                    0,
+                    -1.5,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "thigh_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    -18.293,
+                    0.3759,
+                    -0.7489
+                  ]
+                },
+                {
+                  "time": 0.1625,
+                  "value": [
+                    -23.9158,
+                    0.35,
+                    -1.1185
+                  ]
+                },
+                {
+                  "time": 0.325,
+                  "value": [
+                    -28.0603,
+                    0.2177,
+                    -1.1124
+                  ]
+                },
+                {
+                  "time": 0.35,
+                  "value": [
+                    -28.5688,
+                    0.1905,
+                    -1.0894
+                  ]
+                },
+                {
+                  "time": 0.4875,
+                  "value": [
+                    -23.3694,
+                    0.7098,
+                    -0.4577
+                  ]
+                },
+                {
+                  "time": 0.65,
+                  "value": [
+                    -23.2784,
+                    2.8411,
+                    0.525
+                  ]
+                },
+                {
+                  "time": 0.85,
+                  "value": [
+                    15,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.15,
+                  "value": [
+                    25,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    -12,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    -18.293,
+                    0.3759,
+                    -0.7489
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "shin_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    19.1557,
+                    -0.7253,
+                    1.6498
+                  ]
+                },
+                {
+                  "time": 0.1625,
+                  "value": [
+                    21.4044,
+                    -1.2197,
+                    1.8047
+                  ]
+                },
+                {
+                  "time": 0.325,
+                  "value": [
+                    21.1022,
+                    -1.1992,
+                    1.3627
+                  ]
+                },
+                {
+                  "time": 0.35,
+                  "value": [
+                    20.8357,
+                    -1.1592,
+                    1.2648
+                  ]
+                },
+                {
+                  "time": 0.4875,
+                  "value": [
+                    6.1062,
+                    0.3273,
+                    0.4273
+                  ]
+                },
+                {
+                  "time": 0.65,
+                  "value": [
+                    0.2638,
+                    0.8086,
+                    -2.1162
+                  ]
+                },
+                {
+                  "time": 0.85,
+                  "value": [
+                    -24,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.15,
+                  "value": [
+                    -38,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    6,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    19.1557,
+                    -0.7253,
+                    1.6498
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "foot_r",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    -0.0418,
+                    0.9186,
+                    -1.3322
+                  ]
+                },
+                {
+                  "time": 0.1625,
+                  "value": [
+                    3.3817,
+                    0.5641,
+                    -1.3025
+                  ]
+                },
+                {
+                  "time": 0.325,
+                  "value": [
+                    7.7157,
+                    0.1462,
+                    -0.9106
+                  ]
+                },
+                {
+                  "time": 0.35,
+                  "value": [
+                    8.4574,
+                    0.0762,
+                    -0.83
+                  ]
+                },
+                {
+                  "time": 0.4875,
+                  "value": [
+                    16.4192,
+                    -0.7922,
+                    0.1908
+                  ]
+                },
+                {
+                  "time": 0.65,
+                  "value": [
+                    17.3601,
+                    -1.5205,
+                    3.1256
+                  ]
+                },
+                {
+                  "time": 0.85,
+                  "value": [
+                    8,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.15,
+                  "value": [
+                    10,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.4,
+                  "value": [
+                    4,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": [
+                    -0.0418,
+                    0.9186,
+                    -1.3322
+                  ]
+                }
+              ]
+            },
+            {
+              "bone": "thigh_l",
+              "channel": "rotation",
+              "keyframes": [
+                {
+                  "time": 0,
+                  "value": [
+                    18,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.35,
+                  "value": [
+                    12,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.65,
+                  "value": [
+                    -15,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "time": 0.75,
+                  "value": [
+                    -15.954,
+                    -0.0398,
+                    1.7076
+                  ]
+                },
+                {
+                  "time": 0.85,
+                  "value": [
+                    -20.8761,
+                    -0.316,
+                    2.027
+                  ]
+                },
+                {
+                  "time": 0.9125,
+                  "value": [
+                    -23.4462,
+                    -0.3106,
+                    1.7959
+                  ]
+                },
+                {
+                  "time": 1.075,
+                  "value": [
+                    -27.9733,
+                    -0.1452,
+                    1.6571
+                  ]
+                },
+                {
+                  "time": 1.15,
+                  "value": [
+                    -28.3045,
+                    -0.1326,
+                    1.0972
+                  ]

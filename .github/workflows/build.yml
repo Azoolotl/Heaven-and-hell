@@ -1,8 +1,9 @@
-name: Build Heaven & Hell
+name: Build Heaven & Hell — Sovereigns validation (GeckoLib remapped dependency fix)
+# Rebuild after unconditional GeckoLib dependency wiring and newline fix
 
 on:
   push:
-    branches: [main]
+    branches: [main, feature/age-of-ascension-foundation]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -20,15 +21,19 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: '25'
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.2.1'
+          gradle-version: '9.8.0'
       - name: Extract uploaded project archive
         run: |
           mkdir -p project
           unzip -q heaven-hell-fabric-v0.3.0-dev.zip -d project
+      - name: Upgrade Fabric Loom to GeckoLib-compatible version
+        run: python .github/scripts/patch_loom_geckolib_compat.py project/heaven-hell-fabric
+      - name: Keep Minecraft mod bytecode at Java 21
+        run: python .github/scripts/patch_compile_java_release.py project/heaven-hell-fabric
       - name: Patch Minecraft 1.21.11 API compatibility and existing updates
         run: python .github/scripts/patch_minecraft_1_21_11.py project/heaven-hell-fabric
       - name: Patch Angel regeneration and race projectile abilities
@@ -54,18 +59,93 @@ jobs:
           python .github/scripts/patch_homing_meteors_and_supernova.py project/heaven-hell-fabric
       - name: Apply Protection IV ability damage balance
         run: python .github/scripts/patch_ability_damage_balance.py project/heaven-hell-fabric
+      - name: Apply Age of Ascension mastery and relic foundation
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_age_of_ascension.py.gz.b64'); pathlib.Path('.github/scripts/patch_age_of_ascension.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_age_of_ascension.py project/heaven-hell-fabric
+      - name: Fix Age of Ascension relic tooltip API
+        run: python .github/scripts/patch_age_of_ascension_api_fix.py project/heaven-hell-fabric
+      - name: Apply Age of Evolution
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/EvolutionService.java.gz.b64'); pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/EvolutionService.java').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/EvolutionSigilItem.java.gz.b64'); pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/items/EvolutionSigilItem.java').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_evolution.py.gz.b64'); pathlib.Path('.github/scripts/patch_evolution.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_evolution.py project/heaven-hell-fabric
+      - name: Fix Evolution wing renderer variable scope
+        run: python .github/scripts/patch_evolution_wing_scope.py project/heaven-hell-fabric
+      - name: Balance Evolution passives and add PvP trial progression
+        run: python .github/scripts/patch_evolution_balance_pvp.py project/heaven-hell-fabric
+      - name: Apply Sovereigns bosses and legendary weapons
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereigns_foundation.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereigns_foundation.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereigns_foundation.py project/heaven-hell-fabric
+      - name: Fix Sovereigns Minecraft 1.21.11 API compatibility
+        run: python .github/scripts/patch_sovereigns_api.py project/heaven-hell-fabric
+      - name: Add Seraphiel and Malachar arena atmospheres (particle option fix)
+        run: python .github/scripts/patch_sovereign_arenas.py project/heaven-hell-fabric
+      - name: Add natural Sovereign events and summoning relics
+        run: python .github/scripts/patch_sovereign_events.py project/heaven-hell-fabric
+      - name: Add final-phase Sovereign objectives and animated signatures
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_finale.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_finale.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_finale.py project/heaven-hell-fabric
+      - name: Rebalance Sovereign weapons and encounters
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_balance.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_balance.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_balance.py project/heaven-hell-fabric
+      - name: Apply trust, race-specific PvP karma, and Sovereign mobility update
+        run: python .github/scripts/patch_requested_update_foundation.py project/heaven-hell-fabric
+      - name: Place Sovereign crystals and anchors on safe block surfaces
+        run: python .github/scripts/patch_sovereign_objective_surfaces.py project/heaven-hell-fabric
+      - name: Register Sovereign summon, ambient and ultimate audio events
+        run: python .github/scripts/patch_sovereign_audio.py project/heaven-hell-fabric
+      - name: Convert supplied Blockbench rigs and register animated Sovereign entities
+        run: python .github/scripts/patch_sovereign_models.py project/heaven-hell-fabric
+      - name: Register GeckoLib in centralized Gradle repositories
+        run: python .github/scripts/patch_geckolib_settings_repo.py project/heaven-hell-fabric
+      - name: Verify GeckoLib appears on compile classpath
+        working-directory: project/heaven-hell-fabric
+        run: gradle --no-daemon dependencies --configuration compileClasspath
+      - name: Replace Sovereign weapons with the two-ability combat overhaul
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/templates/SovereignWeaponService.java.gz.b64'); out=pathlib.Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignWeaponService.java'); out.write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python -c "from pathlib import Path; p=Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/items/SovereignWeaponItem.java'); s=p.read_text(); old='SovereignWeaponService.activate(player, this);'; assert old in s; p.write_text(s.replace(old, 'SovereignWeaponService.activate((net.minecraft.server.level.ServerPlayer) player, this);', 1))"
+      - name: Fix standing dash, aim steering, Elytra pose and terrain-breaking impacts
+        run: python .github/scripts/patch_sovereign_weapon_controls.py project/heaven-hell-fabric
+      - name: Install supplied Seraphic Blade and Abyssal Greatsword models
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_weapon_models.py.gz.b64'); pathlib.Path('.github/scripts/patch_weapon_models.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_weapon_models.py project/heaven-hell-fabric
+      - name: Reassemble and apply Sovereign polish — admin-only events, boss cinematics and relic resonance
+        run: |
+          python -c "from pathlib import Path; p=Path('.github/scripts/lumi-polish'); s=''.join((p/f'part-{i:02d}').read_text() for i in range(7)); (p/'payload.b64').write_text(s)"
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/lumi-polish/payload.b64'); pathlib.Path('.github/scripts/lumi-polish/patch_sovereign_polish.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text(),validate=True)))"
+          python .github/scripts/lumi-polish/patch_sovereign_polish.py project/heaven-hell-fabric
+          python -c "from pathlib import Path; p=Path('project/heaven-hell-fabric/src/main/java/com/kuku/heavenhell/gameplay/SovereignCinematicService.java'); s=p.read_text(); old='                if (!boss.hurt(sequence.source, Math.max(1000.0F, boss.getMaxHealth() * 4.0F))) {\\n                    FINISHING_DEATH.remove(boss.getUUID());\\n                }'; new='                boss.hurt(sequence.source, Math.max(1000.0F, boss.getMaxHealth() * 4.0F));\\n                FINISHING_DEATH.remove(boss.getUUID());'; assert old in s, 'Expected void-return hurt compatibility block was not found'; p.write_text(s.replace(old,new,1))"
+      - name: Apply Sovereign Refinement combat, target rotation and Seraphiel hitbox tuning
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_refinement_foundation.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_refinement_foundation.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_refinement_foundation.py project/heaven-hell-fabric
+      - name: Add eight new Sovereign relics and server-side passive effects
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_relic_expansion.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_relic_expansion.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_relic_expansion.py project/heaven-hell-fabric
+      - name: Polish Sovereign weapons, ability feedback and model hand transforms
+        run: |
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_sovereign_weapon_polish.py.gz.b64'); pathlib.Path('.github/scripts/patch_sovereign_weapon_polish.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_sovereign_weapon_polish.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
-          zip -qr ../heaven-hell-fabric-v0.7.1-dev-damage-balance-src.zip heaven-hell-fabric
+          zip -qr ../heaven-hell-fabric-v1.0.5-dev-polish-src.zip heaven-hell-fabric
       - name: Build mod
         working-directory: project/heaven-hell-fabric
         run: gradle --no-daemon clean build
       - name: Upload mod and patched source
         uses: actions/upload-artifact@v4
         with:
-          name: heaven-hell-fabric-v0.7.1-dev-damage-balance
+          name: heaven-hell-fabric-v1.0.5-dev-polish
           path: |
             project/heaven-hell-fabric/build/libs/*.jar
-            heaven-hell-fabric-v0.7.1-dev-damage-balance-src.zip
+            heaven-hell-fabric-v1.0.5-dev-polish-src.zip
           if-no-files-found: error
