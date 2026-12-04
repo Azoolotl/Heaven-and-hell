@@ -156,7 +156,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.NetherPortalBlock;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.chunk.ChunkStatus;
+import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
@@ -213,7 +213,7 @@ public final class ApocalypseFortressService {
         int baseX = requestedCenter.getX();
         int baseZ = requestedCenter.getZ();
         if (mode == ApocalypseEventState.Mode.SMP) {
-            BlockPos spawn = level.getSharedSpawnPos();
+            BlockPos spawn = level.getRespawnData().pos();
             baseX = spawn.getX();
             baseZ = spawn.getZ();
         }
@@ -413,8 +413,8 @@ public final class ApocalypseFortressService {
             int maxX = minX + blueprint.width - 1;
             int minZ = candidateZ - blueprint.anchorZ;
             int maxZ = minZ + blueprint.depth - 1;
-            if (!level.getWorldBorder().isWithinBounds(new BlockPos(minX, level.getMinBuildHeight(), minZ))
-                    || !level.getWorldBorder().isWithinBounds(new BlockPos(maxX, level.getMinBuildHeight(), maxZ))) {
+            if (!level.getWorldBorder().isWithinBounds(new BlockPos(minX, level.getMinY(), minZ))
+                    || !level.getWorldBorder().isWithinBounds(new BlockPos(maxX, level.getMinY(), maxZ))) {
                 continue;
             }
             if (nearPreviousFortress(candidateX, candidateZ, state)) continue;
@@ -451,8 +451,8 @@ public final class ApocalypseFortressService {
             }
             if (!natural || maxSurface - minSurface > 10) continue;
             int baseY = maxSurface;
-            if (baseY + blueprint.height >= level.getMaxBuildHeight() - 4) continue;
-            if (baseY < level.getMinBuildHeight() + 1) continue;
+            if (baseY + blueprint.height >= level.getMaxY() - 4) continue;
+            if (baseY < level.getMinY() + 1) continue;
             return new BlockPos(candidateX, baseY, candidateZ);
         }
         return null;
@@ -814,7 +814,7 @@ public final class ApocalypseCommands {
         if (source.getLevel() == source.getServer().overworld()) {
             center = BlockPos.containing(source.getPosition());
         } else {
-            center = source.getServer().overworld().getSharedSpawnPos();
+            center = source.getServer().overworld().getRespawnData().pos();
         }
         String result = ApocalypseFortressService.generate(source.getServer(), center, state.mode);
         if (result.startsWith("Safe sites selected")) {
