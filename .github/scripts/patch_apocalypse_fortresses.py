@@ -220,12 +220,12 @@ public final class ApocalypseFortressService {
 
         int runLane = (int) ((Math.max(1L, state.runId) - 1L) % 8L) * 320;
         int desiredZ = baseZ + runLane;
-        BlockPos celestialAnchor = findSafeAnchor(level, celestial, baseX - 680, desiredZ, state);
+        BlockPos celestialAnchor = findSafeAnchor(level, celestial, baseX - 680, desiredZ, state, 0);
         if (celestialAnchor == null) {
             return "No safe location found for the Celestial Bastion. Try a less-developed region or move the world spawn.";
         }
 
-        BlockPos infernalAnchor = findSafeAnchor(level, infernal, baseX + 680, desiredZ, state);
+        BlockPos infernalAnchor = findSafeAnchor(level, infernal, baseX + 680, desiredZ, state, 2);
         if (infernalAnchor == null || tooClose(celestialAnchor, infernalAnchor, 400)) {
             return "No safe, separate location found for the Infernal Citadel. Try a less-developed region or move the world spawn.";
         }
@@ -399,7 +399,7 @@ public final class ApocalypseFortressService {
     }
 
     private static BlockPos findSafeAnchor(ServerLevel level, Blueprint blueprint,
-                                           int preferredX, int preferredZ, ApocalypseEventState state) {
+                                           int preferredX, int preferredZ, ApocalypseEventState state, int groundOffset) {
         int[][] offsets = {
                 {0, 0}, {0, 320}, {0, -320}, {320, 0}, {-320, 0},
                 {0, 640}, {0, -640}, {640, 0}, {-640, 0},
@@ -450,7 +450,7 @@ public final class ApocalypseFortressService {
                 }
             }
             if (!natural || maxSurface - minSurface > 10) continue;
-            int baseY = maxSurface;
+            int baseY = maxSurface - groundOffset;
             if (baseY + blueprint.height >= level.getMaxY() - 4) continue;
             if (baseY < level.getMinY() + 1) continue;
             return new BlockPos(candidateX, baseY, candidateZ);
