@@ -85,7 +85,7 @@ public final class ApocalypseArmyService {
     private static final Logger LOGGER = LoggerFactory.getLogger("HeavenAndHell/Apocalypse");
     private static final String ARMY_TAG = "apocalypse_army";
     private static final int MAX_LIVE_PER_FACTION = 32;
-    private static final int TARGET_REFRESH_TICKS = 10;
+    private static final int TARGET_REFRESH_TICKS = 20;
     private static final int TARGET_RANGE = 48;
     private static final Map<MinecraftServer, ArmyRuntime> RUNTIMES = new WeakHashMap<>();
 
@@ -98,7 +98,10 @@ public final class ApocalypseArmyService {
         net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents.ENTITY_LOAD.register((entity, level) -> {
             if (entity instanceof Mob mob && mob.getTags().contains(ARMY_TAG)) {
                 ApocalypseEventState state = ApocalypseStateStore.get(level.getServer());
-                if (state.active && state.paused && mob.getTags().contains(runTag(state.runId))) {
+                if (!state.active || !mob.getTags().contains(runTag(state.runId))) {
+                    level.getServer().getScoreboard().removePlayerFromTeam(mob.getScoreboardName());
+                    mob.discard();
+                } else if (state.paused) {
                     mob.setNoAi(true);
                 }
             }
@@ -588,6 +591,7 @@ public final class ApocalypseArmyService {
         MinecraftServer server = level.getServer();
         ApocalypseEventState state = ApocalypseStateStore.get(server);
         if (!state.active || !mob.getTags().contains(runTag(state.runId))) return;
+        server.getScoreboard().removePlayerFromTeam(mob.getScoreboardName());
         if (mob.getTags().contains(factionTag(ApocalypseEventState.Faction.HEAVEN))) {
             state.heavenArmyAlive = Math.max(0, state.heavenArmyAlive - 1);
         } else if (mob.getTags().contains(factionTag(ApocalypseEventState.Faction.HELL))) {
