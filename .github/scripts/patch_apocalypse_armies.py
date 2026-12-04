@@ -36,8 +36,6 @@ if "originalPlayerTeams" not in state:
 
 army_source = r'''package com.kuku.heavenhell.apocalypse;
 
-import com.kuku.heavenhell.HeavenHell;
-import com.mojang.datafixers.util.Pair;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
@@ -46,7 +44,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -58,9 +55,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.Attributes;
-import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.state.BlockState;
@@ -69,7 +64,6 @@ import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.scores.PlayerTeam;
 import net.minecraft.world.scores.Scoreboard;
-import net.minecraft.world.scores.Team;
 import net.minecraft.world.phys.AABB;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -101,6 +95,14 @@ public final class ApocalypseArmyService {
     public static void register() {
         ServerTickEvents.END_SERVER_TICK.register(ApocalypseArmyService::tick);
         ServerLivingEntityEvents.AFTER_DEATH.register(ApocalypseArmyService::onArmyDeath);
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents.ENTITY_LOAD.register((entity, level) -> {
+            if (entity instanceof Mob mob && mob.getTags().contains(ARMY_TAG)) {
+                ApocalypseEventState state = ApocalypseStateStore.get(level.getServer());
+                if (state.active && state.paused && mob.getTags().contains(runTag(state.runId))) {
+                    mob.setNoAi(true);
+                }
+            }
+        });
         LootTableEvents.MODIFY_DROPS.register((table, context, drops) -> {
             Entity entity = context.getOptionalParameter(LootContextParams.THIS_ENTITY);
             if (entity != null && entity.getTags().contains(ARMY_TAG)) {
@@ -234,14 +236,10 @@ public final class ApocalypseArmyService {
         Scoreboard scoreboard = server.getScoreboard();
         String scoreboardName = state.playerScoreboardNames.get(playerId);
         if (scoreboardName == null || scoreboardName.isBlank()) {
-            try {
-                scoreboardName = server.getProfileCache().get(java.util.UUID.fromString(playerId))
-                        .map(profile -> profile.getName()).orElse(null);
-            } catch (RuntimeException ignored) {
-                scoreboardName = null;
-            }
+            // Player scoreboard names are captured when allegiance is assigned.
+            // If an older/corrupt save lacks one, leave its restoration record untouched.
+            return;
         }
-        if (scoreboardName == null || scoreboardName.isBlank()) return;
 
         scoreboard.removePlayerFromTeam(scoreboardName);
         String previousName = state.originalPlayerTeams.getOrDefault(playerId, "");
@@ -627,7 +625,7 @@ public final class ApocalypseArmyService {
         String name = teamName(runId, faction);
         PlayerTeam team = scoreboard.getPlayerTeam(name);
         if (team == null) team = scoreboard.addPlayerTeam(name);
-        team.setAllowFriendlyFire(true);
+        team.setAllowFriendlyFire(false);
         team.setColor(switch (faction) {
             case HEAVEN -> ChatFormatting.GOLD;
             case HELL -> ChatFormatting.DARK_RED;
