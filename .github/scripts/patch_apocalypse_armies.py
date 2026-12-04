@@ -364,7 +364,7 @@ public final class ApocalypseArmyService {
         if (mob == null) return false;
 
         configureMob(mob, faction, role);
-        mob.moveTo(spawnPos.getX() + 0.5, spawnPos.getY(), spawnPos.getZ() + 0.5,
+        mob.snapTo(spawnPos.getX() + 0.5, spawnPos.getY(), spawnPos.getZ() + 0.5,
                 ThreadLocalRandom.current().nextFloat() * 360.0F, 0.0F);
         mob.setPersistenceRequired();
         mob.setCanPickUpLoot(false);
@@ -877,7 +877,7 @@ mod_source = r'''package com.kuku.heavenhell.apocalypse;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
-import net.fabricmc.fabric.api.entity.event.v1.ServerPlayConnectionEvents;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
