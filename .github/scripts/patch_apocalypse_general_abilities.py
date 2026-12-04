@@ -201,8 +201,8 @@ if "private static final Map<java.util.UUID, CombatState> COMBAT" not in source:
     }
 '''
     source = source[:tick_start] + tick_method + source[tick_end:]
-    once("                    mob.discard();\\n                    removed++;",
-         "                    COMBAT.remove(mob.getUUID());\\n                    mob.discard();\\n                    removed++;",
+    once("                    mob.discard();\n                    removed++;",
+         "                    COMBAT.remove(mob.getUUID());\n                    mob.discard();\n                    removed++;",
          "commander combat-state cleanup")
     once("    private static final class Runtime {",
          "    private static final class CombatState {\n"
