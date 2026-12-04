@@ -781,7 +781,7 @@ new_register = r'''    public static void register(CommandDispatcher<CommandSour
                                         .then(Commands.argument("amount", IntegerArgumentType.integer(1, 64))
                                                 .executes(context -> spawnArmy(context.getSource(),
                                                         ApocalypseEventState.Faction.HELL,
-                                                        IntegerArgumentType.getInteger(context, "amount")))))));
+                                                        IntegerArgumentType.getInteger(context, "amount"))))))));
     }
 '''
 commands = commands[:register_start] + new_register + commands[register_end:]
