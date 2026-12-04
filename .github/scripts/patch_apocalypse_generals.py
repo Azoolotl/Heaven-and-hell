@@ -14,7 +14,7 @@ if "heavenCommanderDefeated" not in state:
     public boolean heavenCommanderDefeated = false;
     public boolean hellCommanderDefeated = false;
 """)
-    state = state.replace("        hellArmyAlive = 0;\\n", "        hellArmyAlive = 0;\\n        heavenCommanderDefeated = false;\\n        hellCommanderDefeated = false;\\n", 1)
+    state = state.replace("        hellArmyAlive = 0;\n", "        hellArmyAlive = 0;\n        heavenCommanderDefeated = false;\n        hellCommanderDefeated = false;\n", 1)
     state_file.write_text(state, encoding="utf-8")
 
 boss_source = r'''package com.kuku.heavenhell.apocalypse;
@@ -256,8 +256,9 @@ if "ApocalypseGeneralService.register()" not in mod:
 
 commands_file = root / "ApocalypseCommands.java"
 commands = commands_file.read_text(encoding="utf-8")
-register_end = commands.index("\n    private static int start(")
+register_method_end = commands.index("\n    private static int start(")
 register_body_start = commands.index("    public static void register(")
+register_close = commands.rfind("    }", register_body_start, register_method_end)
 if 'Commands.literal("general")' not in commands:
     extra = r'''
         dispatcher.register(Commands.literal("apocalypse")
@@ -282,7 +283,7 @@ if 'Commands.literal("general")' not in commands:
                                         context.getSource(), ApocalypseEventState.Faction.HELL)))
                                 .then(Commands.literal("both").executes(context -> summonBothGenerals(context.getSource()))))));
 '''
-    commands = commands[:register_end] + "\n" + extra + commands[register_end:]
+    commands = commands[:register_close] + "\n" + extra + commands[register_close:]
 
 if "private static int summonGeneral(" not in commands:
     method_anchor = "    private static int start("
