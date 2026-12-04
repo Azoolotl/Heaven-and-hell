@@ -60,6 +60,8 @@ jobs:
         run: python .github/scripts/patch_apocalypse_fortresses.py project/heaven-hell-fabric
       - name: Add Apocalypse faction armies and continuous reinforcements
         run: python .github/scripts/patch_apocalypse_armies.py project/heaven-hell-fabric
+      - name: Add original Apocalypse generals and commander boss encounters
+        run: python .github/scripts/patch_apocalypse_generals.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
