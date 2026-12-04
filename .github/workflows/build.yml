@@ -54,6 +54,8 @@ jobs:
           python .github/scripts/patch_homing_meteors_and_supernova.py project/heaven-hell-fabric
       - name: Apply Protection IV ability damage balance
         run: python .github/scripts/patch_ability_damage_balance.py project/heaven-hell-fabric
+      - name: Add Apocalypse event manager, saved run state and admin controls
+        run: python .github/scripts/patch_apocalypse_foundation.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
