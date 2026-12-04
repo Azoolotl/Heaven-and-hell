@@ -219,8 +219,8 @@ if "private static final Map<java.util.UUID, CombatState> COMBAT" not in source:
 commands_file = root / "ApocalypseCommands.java"
 commands = commands_file.read_text(encoding="utf-8")
 commands = commands.replace(
-    "ApocalypseArmyService.endRun(server, state, state.runId);",
-    "ApocalypseGeneralService.clear(server, state);\n            ApocalypseArmyService.endRun(server, state, state.runId);"
+    "if (state.runId > 0L) ApocalypseArmyService.endRun(server, state, state.runId);\\n        else ApocalypseArmyService.restorePlayers(server, state);",
+    "if (state.runId > 0L) {\\n            ApocalypseGeneralService.clear(server, state);\\n            ApocalypseArmyService.endRun(server, state, state.runId);\\n        } else ApocalypseArmyService.restorePlayers(server, state);"
 )
 commands = commands.replace(
     "ApocalypseArmyService.endRun(source.getServer(), state, stoppedRun);",
