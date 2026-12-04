@@ -180,13 +180,12 @@ if "private static final Map<java.util.UUID, CombatState> COMBAT" not in source:
             double dz = target.getZ() - combat.markZ;
             double distance = Math.sqrt(dx * dx + dz * dz);
             if (distance > radius || Math.abs(target.getY() - combat.markY) > 4.5) continue;
-            if (target.hurt(boss.damageSources().magic(), damage)) {
-                double divisor = Math.max(1.0, distance);
-                Vec3 impulse = new Vec3(dx / divisor * knockback, heaven ? 0.42 : 0.55,
-                        dz / divisor * knockback);
-                target.setDeltaMovement(target.getDeltaMovement().add(impulse));
-                if (!heaven) target.igniteForSeconds(combat.ability == 0 ? 5.0F : 3.0F);
-            }
+            target.hurt(boss.damageSources().magic(), damage);
+            double divisor = Math.max(1.0, distance);
+            Vec3 impulse = new Vec3(dx / divisor * knockback, heaven ? 0.42 : 0.55,
+                    dz / divisor * knockback);
+            target.setDeltaMovement(target.getDeltaMovement().add(impulse));
+            if (!heaven) target.igniteForSeconds(combat.ability == 0 ? 5.0F : 3.0F);
         }
         level.sendParticles(ParticleTypes.EXPLOSION_EMITTER, combat.markX, combat.markY + 0.3,
                 combat.markZ, 1, 0.0, 0.0, 0.0, 0.0);
