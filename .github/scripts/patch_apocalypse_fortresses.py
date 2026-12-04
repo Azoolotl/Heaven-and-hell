@@ -157,7 +157,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.NetherPortalBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
-import net.minecraft.world.level.chunk.LevelChunk;
+import net.minecraft.world.level.chunk.ChunkAccess;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import org.slf4j.Logger;
@@ -425,7 +425,7 @@ public final class ApocalypseFortressService {
                 for (int cz = minZ >> 4; cz <= (maxZ >> 4); cz++) {
                     long key = (((long) cx) << 32) | (cz & 0xffffffffL);
                     if (!checkedChunks.add(key)) continue;
-                    LevelChunk chunk = level.getChunkSource().getChunk(cx, cz, ChunkStatus.FULL, true);
+                    ChunkAccess chunk = level.getChunkSource().getChunk(cx, cz, ChunkStatus.FULL, true);
                     if (chunk.getInhabitedTime() > 0L) {
                         visited = true;
                         break;
