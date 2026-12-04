@@ -429,7 +429,7 @@ public final class ApocalypseCommands {
         }
 
         ApocalypseStateStore.save(source.getServer(), state);
-        String message = player.getGameProfile().getName() + " is now aligned with "
+        String message = player.getName().getString() + " is now aligned with "
                 + faction.name().toLowerCase(Locale.ROOT) + ".";
         if (selfJoin) {
             source.sendSuccess(() -> Component.literal("You are now aligned with "
