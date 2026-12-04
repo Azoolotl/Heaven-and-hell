@@ -230,6 +230,19 @@ source = source.replace(
     1
 )
 
+replace_once(
+'''                if (target != null) tickCombat(level, boss, target, bar, heaven);''',
+'''                tickCombat(level, boss, target, bar, heaven);''',
+"advance commander entrance without a target"
+)
+
+replace_once(
+'''        if (now < combat.nextAttackAt) return;''',
+'''        if (target == null) return;
+        if (now < combat.nextAttackAt) return;''',
+"require a target before starting an attack"
+)
+
 if "MobEffects.GLOWING" in source or "addEffect(MobEffects.GLOWING" in source:
     raise SystemExit("Glowing effect reference found in general combat source; refusing to apply.")
 boss_file.write_text(source, encoding="utf-8")
