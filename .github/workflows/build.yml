@@ -58,6 +58,8 @@ jobs:
         run: python .github/scripts/patch_apocalypse_foundation.py project/heaven-hell-fabric
       - name: Add user-provided fortresses and batched Apocalypse generation
         run: python .github/scripts/patch_apocalypse_fortresses.py project/heaven-hell-fabric
+      - name: Add Apocalypse faction armies and continuous reinforcements
+        run: python .github/scripts/patch_apocalypse_armies.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
