@@ -64,6 +64,8 @@ jobs:
         run: python .github/scripts/patch_apocalypse_generals.py project/heaven-hell-fabric
       - name: Add telegraphed signature attacks to Apocalypse generals
         run: python .github/scripts/patch_apocalypse_general_abilities.py project/heaven-hell-fabric
+      - name: Add commander entrances, phases and expanded attacks without glowing marks
+        run: python .github/scripts/patch_apocalypse_general_awakening.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
