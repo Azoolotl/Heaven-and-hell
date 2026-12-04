@@ -37,6 +37,16 @@ replace_once(
 "entrance AI lock"
 )
 
+replace_once(
+'''                bar.setName(boss.getName());
+                bar.setProgress(Math.max(0.0F, Math.min(1.0F, boss.getHealth() / boss.getMaxHealth())));''',
+'''                bar.setName(combat.telegraphTicks > 0
+                        ? Component.literal(attackName(heaven, combat.ability) + " — MOVE!")
+                        : boss.getName());
+                bar.setProgress(Math.max(0.0F, Math.min(1.0F, boss.getHealth() / boss.getMaxHealth())));''',
+"persistent boss-bar attack callout"
+)
+
 # Expand the existing two-attack rotation to a four-attack kit per commander,
 # plus an explicit no-status-effect mark policy.
 replace_once(
