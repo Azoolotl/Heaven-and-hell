@@ -126,6 +126,30 @@ jobs:
         run: |
           cd project
           zip -qr ../heaven-hell-fabric-v0.7.2-dev-apocalypse-siege-src.zip heaven-hell-fabric
+      - name: Upgrade Fabric Loom to match the project metadata
+        working-directory: project/heaven-hell-fabric
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          roots = [Path("."), Path("gradle")]
+          candidates = set()
+          for root in roots:
+              if root.exists():
+                  candidates.update(p for p in root.rglob("*") if p.is_file() and p.suffix in {".gradle", ".kts", ".toml", ".properties"})
+          changed = []
+          for path in sorted(candidates):
+              try:
+                  original = path.read_text(encoding="utf-8")
+              except (UnicodeDecodeError, OSError):
+                  continue
+              updated = original.replace("1.14.10", "1.19.4")
+              if updated != original:
+                  path.write_text(updated, encoding="utf-8")
+                  changed.append(str(path))
+          if not changed:
+              raise SystemExit("Could not find the outdated Fabric Loom 1.14.10 declaration")
+          print("Updated Fabric Loom version in: " + ", ".join(changed))
+          PY
       - name: Build mod
         working-directory: project/heaven-hell-fabric
         run: gradle --no-daemon clean build
