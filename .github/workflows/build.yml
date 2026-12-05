@@ -79,7 +79,18 @@ jobs:
           root = Path(".github/assets/apocalypse")
           output = root / "commander-assets.tar.gz"
           restored = False
-          for stem in ("commander-assets", "runtime-assets"):
+          if output.is_file():
+              try:
+                  with tarfile.open(output, "r:gz") as bundle:
+                      members = bundle.getnames()
+                  if not members:
+                      raise ValueError("archive has no entries")
+                  print(f"Using directly uploaded commander archive: {len(members)} entries")
+                  restored = True
+              except Exception as exc:
+                  output.unlink(missing_ok=True)
+                  print(f"Direct commander archive is invalid: {exc}")
+          for stem in (() if restored else ("commander-assets-payload", "commander-assets", "runtime-assets")):
               chunks = sorted(root.glob(stem + "-*.b64"))
               if not chunks:
                   continue
