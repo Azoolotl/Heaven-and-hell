@@ -122,6 +122,8 @@ jobs:
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_apocalypse_assets.py.gz.b64'); pathlib.Path('.github/scripts/patch_apocalypse_assets.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python .github/scripts/patch_apocalypse_assets.py project/heaven-hell-fabric
 
+      - name: Fix Apocalypse sound playback API for Minecraft 1.21.11
+        run: python .github/scripts/fix_apocalypse_sound_playback.py project/heaven-hell-fabric
       - name: Create patched source archive
         run: |
           cd project
