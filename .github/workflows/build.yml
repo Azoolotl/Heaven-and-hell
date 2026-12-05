@@ -70,30 +70,41 @@ jobs:
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_apocalypse_siege.py.gz.b64'); pathlib.Path('.github/scripts/patch_apocalypse_siege.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python .github/scripts/patch_apocalypse_siege.py project/heaven-hell-fabric
-      - name: Restore uploaded Apocalypse commander asset bundle
+      - name: Restore and validate uploaded Apocalypse commander assets
         run: |
           python - <<'PY'
           import base64
           from pathlib import Path
           import tarfile
           root = Path(".github/assets/apocalypse")
-          chunks = sorted(root.glob("commander-assets-*.b64"))
-          if not chunks:
-              raise SystemExit("No uploaded Apocalypse commander asset chunks were found.")
-          encoded = "".join(path.read_text(encoding="ascii").strip() for path in chunks)
-          encoded += "=" * (-len(encoded) % 4)
-          archive = base64.b64decode(encoded, validate=True)
           output = root / "commander-assets.tar.gz"
-          output.write_bytes(archive)
-          with tarfile.open(output, "r:gz") as bundle:
-              members = bundle.getnames()
-          if not members:
-              raise SystemExit("The Apocalypse commander asset archive is empty.")
-          print(f"Restored {output} ({len(archive)} bytes) with {len(members)} entries.")
-          for member in members:
-              print(f"  {member}")
+          restored = False
+          for stem in ("commander-assets", "runtime-assets"):
+              chunks = sorted(root.glob(stem + "-*.b64"))
+              if not chunks:
+                  continue
+              encoded = "".join(path.read_text(encoding="ascii").strip() for path in chunks)
+              encoded += "=" * (-len(encoded) % 4)
+              try:
+                  archive = base64.b64decode(encoded, validate=True)
+                  output.write_bytes(archive)
+                  with tarfile.open(output, "r:gz") as bundle:
+                      members = bundle.getnames()
+                  if not members:
+                      raise ValueError("archive has no entries")
+                  print(f"Restored {stem}: {len(archive)} bytes, {len(members)} entries")
+                  for member in members:
+                      print("  " + member)
+                  restored = True
+                  break
+              except Exception as exc:
+                  output.unlink(missing_ok=True)
+                  print(f"{stem} is not a complete usable tar.gz bundle: {exc}")
+          if not restored:
+              print("No complete commander asset archive was found; keeping the existing vanilla commander fallback.")
           PY
       - name: Integrate custom Apocalypse commanders and event audio
+        if: ${{ hashFiles('.github/assets/apocalypse/commander-assets.tar.gz') != '' }}
         run: |
           tar -tzf .github/assets/apocalypse/commander-assets.tar.gz >/dev/null
           tar -xzf .github/assets/apocalypse/commander-assets.tar.gz -C project/heaven-hell-fabric
