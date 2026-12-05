@@ -8,10 +8,12 @@ if len(matches) != 1:
 path = matches[0]
 source = path.read_text(encoding="utf-8")
 old = "player.playNotifySound(sound, SoundSource.AMBIENT, volume, pitch);"
-new = "player.serverLevel().playSound(null, player.blockPosition(), sound, SoundSource.AMBIENT, volume, pitch);"
-if old in source:
-    path.write_text(source.replace(old, new), encoding="utf-8")
-    print("Patched Apocalypse sound playback for Minecraft 1.21.11")
+bad = "player.serverLevel().playSound(null, player.blockPosition(), sound, SoundSource.AMBIENT, volume, pitch);"
+new = "player.level().playSound(null, player.blockPosition(), sound, SoundSource.AMBIENT, volume, pitch);"
+if old in source or bad in source:
+    source = source.replace(old, new).replace(bad, new)
+    path.write_text(source, encoding="utf-8")
+    print("Patched Apocalypse sound playback using the Entity level API")
 elif new in source:
     print("Apocalypse sound playback compatibility patch already applied")
 else:
