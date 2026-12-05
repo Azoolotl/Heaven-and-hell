@@ -70,7 +70,36 @@ jobs:
         run: |
           python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_apocalypse_siege.py.gz.b64'); pathlib.Path('.github/scripts/patch_apocalypse_siege.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
           python .github/scripts/patch_apocalypse_siege.py project/heaven-hell-fabric
-      - name: Integrate custom Apocalypse commanders and event audio (when asset bundle is present)
+      - name: Restore uploaded Apocalypse commander asset bundle
+        run: |
+          python - <<'PY'
+          import base64
+          from pathlib import Path
+          import tarfile
+          root = Path(".github/assets/apocalypse")
+          chunks = sorted(root.glob("commander-assets-*.b64"))
+          if not chunks:
+              raise SystemExit("No uploaded Apocalypse commander asset chunks were found.")
+          encoded = "".join(path.read_text(encoding="ascii").strip() for path in chunks)
+          encoded += "=" * (-len(encoded) % 4)
+          archive = base64.b64decode(encoded, validate=True)
+          output = root / "commander-assets.tar.gz"
+          output.write_bytes(archive)
+          with tarfile.open(output, "r:gz") as bundle:
+              members = bundle.getnames()
+          if not members:
+              raise SystemExit("The Apocalypse commander asset archive is empty.")
+          print(f"Restored {output} ({len(archive)} bytes) with {len(members)} entries.")
+          for member in members:
+              print(f"  {member}")
+          PY
+      - name: Integrate custom Apocalypse commanders and event audio
+        run: |
+          tar -tzf .github/assets/apocalypse/commander-assets.tar.gz >/dev/null
+          tar -xzf .github/assets/apocalypse/commander-assets.tar.gz -C project/heaven-hell-fabric
+          python -c "import base64,gzip,pathlib; p=pathlib.Path('.github/scripts/patch_apocalypse_assets.py.gz.b64'); pathlib.Path('.github/scripts/patch_apocalypse_assets.py').write_bytes(gzip.decompress(base64.b64decode(p.read_text())))"
+          python .github/scripts/patch_apocalypse_assets.py project/heaven-hell-fabric
+
         if: ${{ hashFiles('.github/assets/apocalypse/commander-assets.tar.gz') != '' }}
         run: |
           tar -tzf .github/assets/apocalypse/commander-assets.tar.gz >/dev/null
